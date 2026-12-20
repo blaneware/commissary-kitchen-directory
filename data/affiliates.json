@@ -1,0 +1,26 @@
+{
+  "disclosure": "Some links in Tools for Food Entrepreneurs are referral links. If you sign up through one, this directory may receive a referral credit. These tools are not paid kitchen listings.",
+  "tools": [
+    {
+      "id": "hotplate",
+      "name": "Hotplate",
+      "summary": "Preorder and drop pages for bakers, pop-ups, and small food businesses that sell on a schedule.",
+      "url": "https://www.hotplate.com/",
+      "referralUrl": ""
+    },
+    {
+      "id": "toast",
+      "name": "Toast",
+      "summary": "Point of sale, online ordering, and restaurant operations software used by many food businesses.",
+      "url": "https://pos.toasttab.com/",
+      "referralUrl": ""
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "summary": "Payments, online ordering, and point of sale for food trucks, caterers, and market vendors.",
+      "url": "https://squareup.com/",
+      "referralUrl": ""
+    }
+  ]
+}

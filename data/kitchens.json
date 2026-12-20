@@ -1,0 +1,1307 @@
+[
+  {
+    "slug": "the-hatchery-chicago",
+    "name": "The Hatchery Chicago",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "metro": "Chicago",
+    "address": "135 N. Kedzie Ave",
+    "postalCode": "60612",
+    "website": "https://thehatcherychicago.org/",
+    "phone": "312-283-5723",
+    "types": ["food-truck", "bakery", "catering"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Shared kitchen includes walk-in dry, cold, and freezer storage.",
+      "Private kitchens include designated dry, cold, and freezer storage and 24/7 facility and kitchen access.",
+      "The facility describes food truck servicing, loading docks, and support for catering, baking, and food trucks."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The Hatchery's kitchen page describes shared hourly space and private kitchens leased by the month, and asks callers to contact the facility for current pricing.",
+      "No hourly or monthly dollar amounts are published on the official kitchen page checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The official kitchen page does not publish current openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A 67,000-square-foot West Side food incubator with shared and private commercial kitchens, storage, loading docks, and food truck servicing.",
+    "sources": [
+      { "label": "The Hatchery commercial kitchen space", "url": "https://thehatcherychicago.org/who-we-serve/food-entrepreneurs/commercial-kitchen-space/" },
+      { "label": "The Hatchery FAQ", "url": "https://thehatcherychicago.org/faq/" }
+    ],
+    "ruleIds": ["chicago"]
+  },
+  {
+    "slug": "amped-kitchens-chicago",
+    "name": "Amped Kitchens Chicago",
+    "city": "Chicago",
+    "state": "IL",
+    "stateName": "Illinois",
+    "metro": "Chicago",
+    "address": "5801 W. Dickens Ave.",
+    "postalCode": "60639",
+    "website": "https://www.ampedkitchens.com/chicago/",
+    "phone": "872-240-8731",
+    "email": "leasing@ampedkitchens.com",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["monthly", "dedicated"],
+    "amenities": ["storage", "access-24-7", "food-truck-parking"],
+    "amenityNotes": [
+      "Private dedicated kitchens with 24/7 access.",
+      "Dry, cold, and frozen storage, loading docks, and on-site parking.",
+      "Amped describes commissary kitchen rentals for mobile and catering operations. Confirm truck servicing details with leasing."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Private kitchens from about $2,000/month",
+    "pricingNotes": [
+      "Amped's Los Angeles and Chicago pricing page lists full-time private kitchens with a minimum 1-year lease.",
+      "Prep rooms start from about $2,000/month. Kitchens with hoods start at about $3,000–$4,000/month, based on size.",
+      "Move-in is first month's rent plus a two-month deposit, plus a separate monthly fee for utilities, trash, pest control, common-area cleaning, and internet.",
+      "Storage pricing is by contact and requires a full-time kitchen or prep room lease."
+    ],
+    "pricingSourceUrl": "https://www.ampedkitchens.com/los-angeles-and-chicago-kitchen-pricing/",
+    "availability": {
+      "status": "unknown",
+      "note": "The Chicago page does not publish a current openings or waitlist status.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "Private commissary and production kitchens in a converted factory on Chicago's Northwest Side, rented exclusively to one tenant.",
+    "sources": [
+      { "label": "Amped Kitchens Chicago", "url": "https://www.ampedkitchens.com/chicago/" },
+      { "label": "Amped Kitchens pricing", "url": "https://www.ampedkitchens.com/los-angeles-and-chicago-kitchen-pricing/" }
+    ],
+    "ruleIds": ["chicago"]
+  },
+  {
+    "slug": "amped-kitchens-la-north",
+    "name": "Amped Kitchens L.A. North",
+    "city": "Los Angeles",
+    "state": "CA",
+    "stateName": "California",
+    "metro": "Los Angeles",
+    "address": "230 W. Ave. 26",
+    "postalCode": "90031",
+    "website": "https://www.ampedkitchens.com/los-angeles/",
+    "phone": "872-240-8731",
+    "email": "leasing@ampedkitchens.com",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["monthly", "dedicated"],
+    "amenities": ["storage", "access-24-7", "food-truck-parking"],
+    "amenityNotes": [
+      "Dedicated private kitchens with 24/7 access.",
+      "Dry, cold, and frozen storage, loading docks, and on-site parking.",
+      "The Los Angeles page describes expedited permit processing with the L.A. County Department of Public Health."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Private kitchens from about $2,000/month",
+    "pricingNotes": [
+      "Amped publishes one Los Angeles and Chicago pricing page for full-time private kitchens.",
+      "Prep rooms start from about $2,000/month. Kitchens with hoods start at about $3,000–$4,000/month.",
+      "Minimum lease is one year. Storage is priced separately and requires a full-time lease."
+    ],
+    "pricingSourceUrl": "https://www.ampedkitchens.com/los-angeles-and-chicago-kitchen-pricing/",
+    "availability": {
+      "status": "unknown",
+      "note": "The Los Angeles page does not publish current openings.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "Dedicated commissary and production kitchens in Lincoln Heights, formerly L.A. Prep, rented as private tenant spaces.",
+    "sources": [
+      { "label": "Amped Kitchens Los Angeles", "url": "https://www.ampedkitchens.com/los-angeles/" },
+      { "label": "Amped Kitchens pricing", "url": "https://www.ampedkitchens.com/los-angeles-and-chicago-kitchen-pricing/" }
+    ],
+    "ruleIds": ["los-angeles-county"]
+  },
+  {
+    "slug": "amped-kitchens-la-south",
+    "name": "Amped Kitchens L.A. South",
+    "city": "Los Angeles",
+    "state": "CA",
+    "stateName": "California",
+    "metro": "Los Angeles",
+    "address": "6130 S. Avalon Blvd",
+    "postalCode": "90003",
+    "website": "https://www.ampedkitchens.com/los-angeles/",
+    "phone": "872-240-8731",
+    "email": "leasing@ampedkitchens.com",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["monthly", "dedicated"],
+    "amenities": ["storage", "access-24-7", "food-truck-parking"],
+    "amenityNotes": [
+      "Dedicated private kitchens with 24/7 access.",
+      "Dry, cold, and frozen storage and on-site parking.",
+      "The Los Angeles page notes bakery kitchens with ovens and jumbo commissary kitchens with private walk-in coolers at L.A. South. Confirm current availability with leasing."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Private kitchens from about $2,000/month",
+    "pricingNotes": [
+      "Published starting ranges are on Amped's shared Los Angeles and Chicago pricing page.",
+      "Prep rooms from about $2,000/month; hood kitchens from about $3,000–$4,000/month.",
+      "Short-term rental is described as case-by-case."
+    ],
+    "pricingSourceUrl": "https://www.ampedkitchens.com/los-angeles-and-chicago-kitchen-pricing/",
+    "availability": {
+      "status": "unknown",
+      "note": "The Los Angeles page mentions specific bakery and commissary spaces as available, but does not give a dated openings list for the whole facility.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A converted granary with private food production spaces, including bakery and commissary kitchens, in South Los Angeles.",
+    "sources": [
+      { "label": "Amped Kitchens Los Angeles", "url": "https://www.ampedkitchens.com/los-angeles/" },
+      { "label": "Amped Kitchens pricing", "url": "https://www.ampedkitchens.com/los-angeles-and-chicago-kitchen-pricing/" }
+    ],
+    "ruleIds": ["los-angeles-county"]
+  },
+  {
+    "slug": "la-cocina-folsom",
+    "name": "La Cocina on Folsom",
+    "city": "San Francisco",
+    "state": "CA",
+    "stateName": "California",
+    "metro": "San Francisco Bay Area",
+    "address": "2948 Folsom Street",
+    "postalCode": "94110",
+    "website": "https://www.lacocinasf.org/commercial-kitchen-rental",
+    "phone": "415-824-2729",
+    "email": "walter@lacocinasf.org",
+    "types": ["bakery", "catering"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage"],
+    "amenityNotes": [
+      "Cold, frozen, and dry storage rented monthly.",
+      "Eight prep stations rented hourly. No on-site parking at either La Cocina location.",
+      "Hours listed on the rental page: Monday, Tuesday, Thursday, and Friday 6am–10pm; Wednesday 6am–5pm; Saturday and Sunday 6am–8pm."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "From $30/hour at Folsom",
+    "pricingNotes": [
+      "La Cocina's rental page gives general guidance for Folsom: kitchen rental starts at $30/hour, storage shelves start at $90/month, and the minimum commitment is 10 hours per month.",
+      "A $500 security deposit is required. Detailed pricing is confirmed with the kitchen manager.",
+      "Renters need a San Francisco Department of Public Health Permit to Operate, among other documents listed on the rental page."
+    ],
+    "pricingSourceUrl": "https://www.lacocinasf.org/commercial-kitchen-rental",
+    "availability": {
+      "status": "unknown",
+      "note": "La Cocina accepts rental requests on a rolling basis and gives priority to incubator businesses. Afternoons, evenings, and weekends tend to have more availability. Contact the kitchen manager for current openings.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A licensed Mission District shared kitchen with hourly prep stations and monthly cold, frozen, and dry storage.",
+    "sources": [
+      { "label": "La Cocina kitchen rental", "url": "https://www.lacocinasf.org/commercial-kitchen-rental" }
+    ],
+    "ruleIds": ["san-francisco"]
+  },
+  {
+    "slug": "la-cocina-hyde",
+    "name": "La Cocina on Hyde",
+    "city": "San Francisco",
+    "state": "CA",
+    "stateName": "California",
+    "metro": "San Francisco Bay Area",
+    "address": "101 Hyde Street",
+    "postalCode": "94102",
+    "website": "https://www.lacocinasf.org/commercial-kitchen-rental",
+    "phone": "415-824-2729",
+    "email": "sabrina@lacocinasf.org",
+    "types": ["bakery", "catering"],
+    "pricingModels": ["hourly"],
+    "amenities": ["storage"],
+    "amenityNotes": [
+      "Refrigeration and dry storage.",
+      "Nine prep stations. No on-site parking.",
+      "Hours listed: Monday and Tuesday 6am–8pm; Wednesday 6am–5pm; Thursday–Sunday 6am–8pm."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The rental page publishes starting hourly and storage figures as general guidance for Folsom, and asks renters to contact the kitchen manager for detailed pricing.",
+      "Hyde-specific dollar rates are not stated separately on the page checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "Rental requests are accepted on a rolling basis. Contact the Hyde kitchen manager for current availability.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "La Cocina's Tenderloin shared-use kitchen, with prep stations, refrigeration, dry storage, and on-site staff.",
+    "sources": [
+      { "label": "La Cocina kitchen rental", "url": "https://www.lacocinasf.org/commercial-kitchen-rental" }
+    ],
+    "ruleIds": ["san-francisco"]
+  },
+  {
+    "slug": "cook-collective-brooklyn",
+    "name": "Cook Collective",
+    "city": "Brooklyn",
+    "state": "NY",
+    "stateName": "New York",
+    "metro": "New York City",
+    "address": "999 Atlantic Avenue",
+    "postalCode": "11238",
+    "website": "https://cookcollectivekitchen.com/",
+    "phone": "718-500-0285",
+    "email": "hello@cookcollectivekitchen.com",
+    "types": ["catering", "ghost", "bakery"],
+    "pricingModels": ["hourly", "dedicated"],
+    "amenities": ["storage"],
+    "amenityNotes": [
+      "Monthly dry, cold, and frozen storage.",
+      "Eight preparation stations rented by 7.5-hour shifts.",
+      "The site lists bakery equipment including a rack oven, dough sheeter, and proofer."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Shifts from $195",
+    "pricingNotes": [
+      "Cook Collective's site says station rentals are by the shift, memberships start as low as 2 shifts per month, and prices start from $195 per shift.",
+      "Shift windows published on the site: AM 8:00am–3:30pm, PM 4:00pm–11:30pm, overnight 12:00am–7:30am."
+    ],
+    "pricingSourceUrl": "https://cookcollectivekitchen.com/",
+    "availability": {
+      "status": "unknown",
+      "note": "The site asks prospective members to book a tour. It does not publish openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A 6,500-square-foot Brooklyn shared kitchen for caterers, pop-ups, virtual restaurants, and packaged-food makers.",
+    "sources": [
+      { "label": "Cook Collective", "url": "https://cookcollectivekitchen.com/" }
+    ],
+    "ruleIds": ["nyc"]
+  },
+  {
+    "slug": "chefscape-maiden-lane",
+    "name": "ChefScape Kitchen, Maiden Lane",
+    "city": "New York",
+    "state": "NY",
+    "stateName": "New York",
+    "metro": "New York City",
+    "address": "180 Maiden Lane",
+    "postalCode": "10038",
+    "website": "https://www.chefscapekitchen.com/shared-kitchens",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "24/7 kitchen access and building security.",
+      "Lockable dry, cold, and frozen storage.",
+      "ChefScape describes this Financial District facility as a shared commissary kitchen with flexible monthly rentals."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The shared kitchens page describes flexible monthly rentals and does not publish dollar rates."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings or waitlist are published on the shared kitchens page.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "ChefScape's original Financial District shared commissary kitchen for small food entrepreneurs.",
+    "sources": [
+      { "label": "ChefScape shared kitchens", "url": "https://www.chefscapekitchen.com/shared-kitchens" }
+    ],
+    "ruleIds": ["nyc"]
+  },
+  {
+    "slug": "chefscape-west-houston",
+    "name": "ChefScape Kitchen, West Houston",
+    "city": "New York",
+    "state": "NY",
+    "stateName": "New York",
+    "metro": "New York City",
+    "address": "116 West Houston Street",
+    "postalCode": "10012",
+    "website": "https://www.chefscapekitchen.com/shared-kitchens",
+    "types": ["ghost", "catering"],
+    "pricingModels": ["dedicated"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "24/7 kitchen access.",
+      "Lockable dry, cold, and frozen storage.",
+      "ChefScape describes this SoHo kitchen as ghost kitchens for established food and beverage concepts, with private suite options."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "No dollar rates are published on the shared kitchens page."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings or waitlist are published on the shared kitchens page.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A SoHo ChefScape kitchen described as ghost kitchens and private suites for established food concepts.",
+    "sources": [
+      { "label": "ChefScape shared kitchens", "url": "https://www.chefscapekitchen.com/shared-kitchens" }
+    ],
+    "ruleIds": ["nyc"]
+  },
+  {
+    "slug": "union-kitchen-dc",
+    "name": "Union Kitchen",
+    "city": "Washington",
+    "state": "DC",
+    "stateName": "District of Columbia",
+    "metro": "Washington, DC",
+    "address": "1625 Eckington Place NE, Ste 140",
+    "postalCode": "20002",
+    "website": "https://www.unionkitchen.com/commercial-kitchen-space-dc",
+    "phone": "301-818-1701",
+    "email": "support@unionkitchen.com",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Walk-in cold storage, blast chillers, loading docks, and a freight elevator.",
+      "The facility is described as open 24/7.",
+      "Union Kitchen states there is no overnight food-truck parking on this block. This listing is a shared production kitchen, not a truck-parking commissary."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Membership $899–$3,290/month",
+    "pricingNotes": [
+      "Published monthly tiers: R&D $899 (2 equipment days), Essentials $999 (5 days), Production Pro $1,399 (8 days), Premium $3,290 (unlimited).",
+      "Union Kitchen says hourly access is not the model. A day pass may be available by asking on an intro call.",
+      "Some specialized equipment carries an additional fee. Memberships run 3, 6, or 12 months."
+    ],
+    "pricingSourceUrl": "https://www.unionkitchen.com/commercial-kitchen-space-dc",
+    "availability": {
+      "status": "unknown",
+      "note": "The kitchen page invites an intro call and tour. It does not publish openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A certified shared commercial kitchen in Eckington for packaged food and beverage production, with monthly memberships and cold storage.",
+    "sources": [
+      { "label": "Union Kitchen commercial kitchen space", "url": "https://www.unionkitchen.com/commercial-kitchen-space-dc" },
+      { "label": "What a Union Kitchen membership includes", "url": "https://www.unionkitchen.com/guides/whats-included-union-kitchen-membership" }
+    ],
+    "ruleIds": ["washington-dc"]
+  },
+  {
+    "slug": "commonwealth-kitchen-dorchester",
+    "name": "CommonWealth Kitchen",
+    "city": "Dorchester",
+    "state": "MA",
+    "stateName": "Massachusetts",
+    "metro": "Boston",
+    "address": "196 Quincy Street",
+    "postalCode": "02121",
+    "website": "https://commonwealthkitchen.org/",
+    "types": ["food-truck", "bakery", "catering"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "food-truck-parking"],
+    "amenityNotes": [
+      "Dry, cold, and frozen storage, priced separately on the kitchen pricing page.",
+      "Members have 24/7 access to storage. Kitchen hours published in the membership FAQ are Monday–Saturday 7am–9pm and Sunday 8am–2pm.",
+      "The pricing page lists a food truck fee that includes parking, electrical, and dishwashing access."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Membership from $150/month; truck fee $200/month",
+    "pricingNotes": [
+      "The official pricing page lists incubation at $150/month, start-up at $300/month including 50 kitchen hours, scaling at $235/month, and growth at $425/month.",
+      "Growth-stage additional hours are listed at $35, $30, or $25 per hour depending on volume.",
+      "Food trucks: $200/month all-inclusive fee covering parking, electrical, and dishwashing access.",
+      "Storage examples on the same page include dry shelves from $22/month and frozen cages at $113.75/month. The membership FAQ lists a $700 refundable security deposit.",
+      "Confirm current rates with CommonWealth Kitchen before relying on these published figures."
+    ],
+    "pricingSourceUrl": "https://commonwealthkitchen.org/offerings/shared-kitchen/pricing/",
+    "availability": {
+      "status": "unknown",
+      "note": "The pricing and FAQ pages do not publish current openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Dorchester shared-kitchen incubator with membership pricing, storage, and a published food-truck fee.",
+    "sources": [
+      { "label": "CommonWealth Kitchen pricing", "url": "https://commonwealthkitchen.org/offerings/shared-kitchen/pricing/" },
+      { "label": "CommonWealth Kitchen membership FAQ", "url": "https://commonwealthkitchen.org/who-we-help/become-a-member/faq/" }
+    ],
+    "ruleIds": ["boston"]
+  },
+  {
+    "slug": "capital-kitchens-austin",
+    "name": "Capital Kitchens",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Austin",
+    "address": "1606 W Stassney Ln #1",
+    "postalCode": "78745",
+    "website": "https://www.capital-kitchens.com/",
+    "phone": "512-686-4456",
+    "email": "hello@capital-kitchens.com",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "gray-water"],
+    "amenityNotes": [
+      "Mobile food vendors can dump wastewater and fill fresh water. Limited emergency cold storage is described for commissary clients.",
+      "Dry and cold storage may carry additional charges for kitchen users.",
+      "Mobile commissary service is by appointment."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Kitchen $29–$33/hour; truck commissary $99/month",
+    "pricingNotes": [
+      "Rates page: $33/hour flat rate for main kitchen users and $29/hour for prep-only businesses, with a 12-hour monthly minimum.",
+      "Mobile food rates page: $99 security deposit, 3-month minimum, monthly rate $99, quarterly $264, annual $720.",
+      "A Food Enterprise permit is required to rent kitchen space. Insurance requirements are listed on the kitchen's pages."
+    ],
+    "pricingSourceUrl": "https://www.capital-kitchens.com/rates",
+    "availability": {
+      "status": "openings",
+      "note": "The mobile food page says there is always room for more mobile food trucks and asks operators to make an appointment.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "An Austin shared kitchen and central prep facility with published hourly kitchen rates and a monthly mobile-food commissary rate.",
+    "sources": [
+      { "label": "Capital Kitchens rates", "url": "https://www.capital-kitchens.com/rates" },
+      { "label": "Capital Kitchens mobile food", "url": "https://www.capital-kitchens.com/mobile-food-trucks" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "wingman-kitchens-austin",
+    "name": "Wingman Kitchens Austin",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Austin",
+    "address": "1023 Springdale Rd, Bldg. 1, Ste. I",
+    "postalCode": "78721",
+    "website": "https://www.wingmankitchens.com/",
+    "phone": "512-710-6347",
+    "email": "info@wingmankitchens.com",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "gray-water", "access-24-7"],
+    "amenityNotes": [
+      "Anytime Access plans include 24/7 kitchen access. Night and graveyard plans restrict hours.",
+      "Dry, cold, and frozen storage are priced per shelf.",
+      "The Austin mobile vendor page says Wingman can sign a commissary letter and provide wastewater dump and fresh water fill for unrestricted permit holders."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Plans from $140/month",
+    "pricingNotes": [
+      "Wingman's pricing article, marked current as of February 2026 and updated September 2, says Austin uses the same structure as Houston.",
+      "Anytime Access starts at $140/month for 4 hours, with overage from $35/hour down to $16/hour on the 120-hour plan at $1,900/month.",
+      "Night and graveyard tiers are published on the same page. Storage is listed at $15–$100 per shelf per month.",
+      "Confirm current rates with Wingman before booking."
+    ],
+    "pricingSourceUrl": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens",
+    "availability": {
+      "status": "openings",
+      "note": "The Austin mobile food page says Wingman always has room for more mobile food trucks and trailers, by appointment.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A shared commercial kitchen and registered central prep facility on Springdale Road, with monthly hour packages and mobile-vendor servicing.",
+    "sources": [
+      { "label": "Wingman Kitchens pricing", "url": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens" },
+      { "label": "Wingman Austin mobile food vendors", "url": "https://www.wingmankitchens.com/austin-mobile-food-vendors" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "wingman-kitchens-houston-aldine",
+    "name": "Wingman Kitchens Houston, Aldine Mail Route",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Houston",
+    "address": "3000 Aldine Mail Rte Rd",
+    "postalCode": "77039",
+    "website": "https://www.wingmankitchens.com/",
+    "phone": "713-653-3370",
+    "types": ["catering", "bakery", "food-truck"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Wingman's pricing article describes shared kitchen access by monthly hour packages, including a 24/7 Anytime tier.",
+      "Dry, cold, and frozen storage are listed as available for an extra monthly shelf fee.",
+      "Confirm mobile-vendor servicing for this Houston address directly. The fetched mobile-vendor page is written for Austin."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Plans from $140/month",
+    "pricingNotes": [
+      "The pricing article says Houston plans start at $140/month and lists the same tier table used for Austin.",
+      "Confirm the current rate sheet with the Houston location."
+    ],
+    "pricingSourceUrl": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens",
+    "availability": {
+      "status": "unknown",
+      "note": "The Houston locations are named on Wingman's site. Openings language on the fetched mobile page refers to Austin.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Wingman shared kitchen in north Houston with published monthly hour packages.",
+    "sources": [
+      { "label": "Wingman Kitchens pricing", "url": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "wingman-kitchens-houston-pinemont",
+    "name": "Wingman Kitchens Houston, Pinemont",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Houston",
+    "address": "5503 Pinemont Drive",
+    "postalCode": "77092",
+    "website": "https://www.wingmankitchens.com/",
+    "phone": "713-653-3370",
+    "types": ["catering", "bakery", "food-truck"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Listed by Wingman as a Houston location.",
+      "Published pricing is the shared Wingman monthly package structure. Confirm amenities for this address with the kitchen."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Plans from $140/month",
+    "pricingNotes": [
+      "Wingman's pricing article applies its published Houston rates across the locations it names. Confirm this address uses the same sheet."
+    ],
+    "pricingSourceUrl": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens",
+    "availability": {
+      "status": "unknown",
+      "note": "No location-specific openings are published on the pages checked.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "Wingman's Garden Oaks / Pinemont shared kitchen in Houston.",
+    "sources": [
+      { "label": "Wingman Kitchens pricing", "url": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "wingman-kitchens-san-antonio",
+    "name": "Wingman Kitchens San Antonio",
+    "city": "San Antonio",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "San Antonio",
+    "address": "10000 I-10, Ste 210",
+    "postalCode": "78230",
+    "website": "https://www.wingmankitchens.com/",
+    "phone": "512-710-6347",
+    "types": ["catering", "bakery", "food-truck"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Named as a Wingman location on the kitchen's pricing article.",
+      "Confirm storage, access hours, and mobile servicing for this address with Wingman."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Plans from $140/month",
+    "pricingNotes": [
+      "The pricing article describes one published package structure for Wingman locations. Confirm San Antonio rates directly."
+    ],
+    "pricingSourceUrl": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens",
+    "availability": {
+      "status": "unknown",
+      "note": "No San Antonio openings status is published on the pages checked.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Wingman shared kitchen on I-10 in San Antonio.",
+    "sources": [
+      { "label": "Wingman Kitchens pricing", "url": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "wingman-kitchens-missouri-city",
+    "name": "Wingman Kitchens Missouri City",
+    "city": "Missouri City",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Houston",
+    "address": "4719 Lexington Blvd",
+    "postalCode": "77459",
+    "website": "https://www.wingmankitchens.com/",
+    "phone": "713-653-3370",
+    "types": ["catering", "bakery"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Named as a Wingman location serving the Houston area.",
+      "Confirm amenities and mobile servicing with the kitchen."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Plans from $140/month",
+    "pricingNotes": [
+      "Listed among Wingman locations on the kitchen's pricing article. Confirm the local rate sheet."
+    ],
+    "pricingSourceUrl": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens",
+    "availability": {
+      "status": "unknown",
+      "note": "No openings status is published for this location on the pages checked.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Wingman shared kitchen in Missouri City, in the Houston metro.",
+    "sources": [
+      { "label": "Wingman Kitchens pricing", "url": "https://www.wingmankitchens.com/post/how-much-does-commercial-kitchen-rental-cost-at-wingman-kitchens" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "manons-shared-kitchen-austin",
+    "name": "Manon's Shared Kitchen",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Austin",
+    "address": "8309 Research Blvd",
+    "postalCode": "78758",
+    "website": "https://www.manonssharedkitchen.com/",
+    "phone": "512-587-3080",
+    "email": "info@manons.com",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "24/7 secured access and security monitoring.",
+      "Dry, cold, and freezer storage.",
+      "The kitchen describes itself as a registered central prep facility for food trucks."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Tiered rates as low as $11/hour",
+    "pricingNotes": [
+      "The pricing page says tiered pricing is based on monthly hours used, for as low as $11/hour, with peak and off-peak rates.",
+      "Contracts are month to month with a 6-month minimum.",
+      "A full rate card is not published on the page checked. Ask the kitchen for the current tier sheet."
+    ],
+    "pricingSourceUrl": "https://www.manonssharedkitchen.com/commercial-kitchen-pricing",
+    "availability": {
+      "status": "unknown",
+      "note": "The pricing page says the kitchen is looking to partner with local food trucks. It does not publish a formal openings or waitlist status.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "An Austin shared kitchen and registered central prep facility with 24/7 access and published starting hourly pricing.",
+    "sources": [
+      { "label": "Manon's Shared Kitchen pricing", "url": "https://www.manonssharedkitchen.com/commercial-kitchen-pricing" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "seattle-commissary-kitchen",
+    "name": "Seattle Commissary Kitchen",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "metro": "Seattle",
+    "address": "4634 E Marginal Way S",
+    "postalCode": "98134",
+    "website": "https://www.seattlecommissary.com/",
+    "phone": "206-451-7323",
+    "email": "info@seattlecommissary.com",
+    "types": ["food-truck", "catering", "bakery", "ghost"],
+    "pricingModels": ["monthly", "dedicated"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Alarm and key access 24/7.",
+      "Dry, refrigerator, and freezer shelving reserved separately.",
+      "The site says the business has four Seattle locations. This listing uses the address published on the membership page."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Membership from $360/month",
+    "pricingNotes": [
+      "Set-schedule membership starts at $360/month for a graveyard shift one day a week.",
+      "Flex membership has a $750 monthly minimum. Published flex day rates are $180 morning, $153 afternoon/evening, and $90 graveyard.",
+      "Storage examples: dry shelf $50/month; refrigerator shelf $112.50 or $150; freezer shelf $150 or $200.",
+      "A $100 application fee is listed. Rates are per workstation."
+    ],
+    "pricingSourceUrl": "https://www.seattlecommissary.com/membership/",
+    "availability": {
+      "status": "unknown",
+      "note": "The site invites tours and says cooking can start in as little as two weeks after signup. It does not publish a current openings count.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A membership commissary with published shift rates, storage pricing, and 24/7 access, serving food trucks, caterers, bakers, and delivery kitchens.",
+    "sources": [
+      { "label": "Seattle Commissary Kitchen", "url": "https://www.seattlecommissary.com/" },
+      { "label": "Seattle Commissary Kitchen membership", "url": "https://www.seattlecommissary.com/membership/" }
+    ],
+    "ruleIds": ["king-county"]
+  },
+  {
+    "slug": "kbm-seattle-commissary",
+    "name": "KBM Seattle Commissary Kitchen",
+    "city": "Seattle",
+    "state": "WA",
+    "stateName": "Washington",
+    "metro": "Seattle",
+    "address": "5604 Delridge Way Southwest",
+    "postalCode": "98106",
+    "website": "https://www.kbmseattle.com/",
+    "phone": "206-669-2087",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["monthly", "dedicated"],
+    "amenities": ["storage", "food-truck-parking", "gray-water", "access-24-7"],
+    "amenityNotes": [
+      "16 secure parking spaces with overnight power.",
+      "Fresh water access and grey water disposal.",
+      "24/7 key access. Bakery equipment includes a bakers table, sheet-pan oven, and proof box.",
+      "Part-time and full-time plans include cooler, freezer, and dry storage as described on the rates list."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Plans from $400/month",
+    "pricingNotes": [
+      "Hot dog cart plan: $400/month, no utilities, daily dishwash, no storage.",
+      "Farmers market plan: $450/month plus utilities.",
+      "Part-time production: $600/month plus utilities for one person, $750 for two.",
+      "Standard full-time workstation: $1,100/month plus utilities.",
+      "The site lists a large full-time workstation range and marks part of that range with a question mark, so this directory does not treat that range as a confirmed rate."
+    ],
+    "pricingSourceUrl": "https://www.kbmseattle.com/",
+    "availability": {
+      "status": "unknown",
+      "note": "The site asks callers to phone for details and does not publish openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Delridge commissary with published monthly plans, truck parking, water fill, and grey-water disposal.",
+    "sources": [
+      { "label": "KBM Seattle Commissary Kitchen", "url": "https://www.kbmseattle.com/" }
+    ],
+    "ruleIds": ["king-county"]
+  },
+  {
+    "slug": "denver-commissary",
+    "name": "Denver Commissary",
+    "city": "Denver",
+    "state": "CO",
+    "stateName": "Colorado",
+    "metro": "Denver",
+    "address": "3600 E. 40th Ave",
+    "postalCode": "80205",
+    "website": "https://denvercommissary.com/",
+    "phone": "303-369-4653",
+    "email": "info@denvercommissary.com",
+    "types": ["food-truck", "catering", "ghost"],
+    "pricingModels": ["monthly"],
+    "amenities": ["storage", "food-truck-parking", "gray-water", "access-24-7"],
+    "amenityNotes": [
+      "Secure off-street parking with electrical outlets and grey water handling.",
+      "Dry, refrigerated, and frozen storage.",
+      "24/7 access. The site describes the kitchen as built for food trucks, meal delivery, restaurants, and caterers."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Food truck from $675; catering from $525",
+    "pricingNotes": [
+      "The official site lists Food Truck at $675 and up, including parking, a flexible kitchen allotment, and storage.",
+      "Catering is listed at $525 and up, including kitchen use and storage.",
+      "Confirm what the starting price includes before signing."
+    ],
+    "pricingSourceUrl": "https://denvercommissary.com/",
+    "availability": {
+      "status": "unknown",
+      "note": "The site asks operators to schedule a tour and does not publish openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Denver commissary for food trucks and caterers with published starting monthly rates, parking, storage, and grey-water handling.",
+    "sources": [
+      { "label": "Denver Commissary", "url": "https://denvercommissary.com/" },
+      { "label": "Denver commissary vendor list", "url": "https://www.denvergov.org/content/dam/denvergov/Portals/723/documents/Commissary_List.pdf" }
+    ],
+    "ruleIds": ["denver"]
+  },
+  {
+    "slug": "sisterhood-kitchen-collective",
+    "name": "Sisterhood Kitchen Collective",
+    "city": "Portland",
+    "state": "OR",
+    "stateName": "Oregon",
+    "metro": "Portland",
+    "address": "4619 N Michigan Ave",
+    "postalCode": "97217",
+    "website": "https://skcpdx.org/",
+    "types": ["bakery", "catering"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "24/7 secure keypad access.",
+      "Dry storage, walk-in cold storage, and freezer storage.",
+      "Street parking. The kitchen is centered on BIPOC women food entrepreneurs and open to food entrepreneurs who share that mission."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Packages from $300/month; hourly from $22",
+    "pricingNotes": [
+      "Monthly packages: Night Owl 20 off-peak hours $300; Essential 20 hours $440; Artisan 40 hours $840; Collective 60 hours $1,300 with storage; Legacy 80 hours $1,500 with storage.",
+      "Additional package hours $22/hour. Affiliate membership $25/hour. One-time rental $25/hour with a 4-hour minimum.",
+      "Storage shelves are listed from $40 to $100 per month. Orientation fee $100 and security deposit $100."
+    ],
+    "pricingSourceUrl": "https://skcpdx.org/services/kitchen-memberships-scholarships/kitchen-membership-150523468",
+    "availability": {
+      "status": "unknown",
+      "note": "Affiliate kitchen time is booked based on availability, with scheduling priority for monthly package members. No waitlist is published.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A North Portland shared kitchen with published hourly and monthly packages, storage rates, and 24/7 access.",
+    "sources": [
+      { "label": "Sisterhood Kitchen Collective", "url": "https://skcpdx.org/" },
+      { "label": "Sisterhood Kitchen membership and pricing", "url": "https://skcpdx.org/services/kitchen-memberships-scholarships/kitchen-membership-150523468" }
+    ],
+    "ruleIds": ["multnomah"]
+  },
+  {
+    "slug": "rockwood-market-hall-kitchen",
+    "name": "Rockwood Market Hall Commissary Kitchen",
+    "city": "Portland",
+    "state": "OR",
+    "stateName": "Oregon",
+    "metro": "Portland",
+    "address": "458 SE 185th Ave",
+    "postalCode": "97233",
+    "website": "https://www.rockwoodmarkethall.com/rent-commissary-kitchen",
+    "types": ["catering", "bakery", "food-truck"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "24/7 accessible commissary kitchen.",
+      "Cooler and freezer storage rented by the rack.",
+      "The rental page describes the kitchen as available for culinary entrepreneurs. Confirm mobile-unit servicing with the kitchen manager."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "$20–$25/hour; packages from $400/month",
+    "pricingNotes": [
+      "Flat rate: $25/hour peak (4am–11pm) and $20/hour off-peak (11pm–4am), 1-hour minimum.",
+      "Monthly packages from 20 hours at $400 to 140 hours at $1,680.",
+      "Cold storage $75 or $100 per rack per month; freezer storage $150 per rack. Package storage rates are lower."
+    ],
+    "pricingSourceUrl": "https://www.rockwoodmarkethall.com/rent-commissary-kitchen",
+    "availability": {
+      "status": "openings",
+      "note": "The official rental page says commissary kitchen space is available today. Confirm current booking windows with the kitchen.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A 24/7 commissary kitchen at Rockwood Market Hall with published hourly, package, and storage rates.",
+    "sources": [
+      { "label": "Rockwood Market Hall commissary kitchen", "url": "https://www.rockwoodmarkethall.com/rent-commissary-kitchen" }
+    ],
+    "ruleIds": ["multnomah"]
+  },
+  {
+    "slug": "cherry-pit-kitchen",
+    "name": "Cherry Pit Kitchen",
+    "city": "Portland",
+    "state": "OR",
+    "stateName": "Oregon",
+    "metro": "Portland",
+    "address": "722 N. Sumner St.",
+    "postalCode": "97217",
+    "website": "https://www.cherrypitkitchen.com/",
+    "email": "cherrypitkitchen@gmail.com",
+    "types": ["food-truck", "bakery", "catering"],
+    "pricingModels": ["hourly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "24/7 access and temperature-controlled facilities.",
+      "The site describes tailored storage options.",
+      "Serves bakers, caterers, food truck operators, farmers market vendors, and packaged-food businesses."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The site says hourly rates scale with needs and does not publish dollar amounts."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The site describes drop-in, part-time, and full-time booking and does not publish openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A family-owned North Portland commissary kitchen for bakers, caterers, food trucks, and market vendors.",
+    "sources": [
+      { "label": "Cherry Pit Kitchen", "url": "https://www.cherrypitkitchen.com/" }
+    ],
+    "ruleIds": ["multnomah"]
+  },
+  {
+    "slug": "miami-kitchen-incubator",
+    "name": "Miami Kitchen Incubator",
+    "city": "Miami",
+    "state": "FL",
+    "stateName": "Florida",
+    "metro": "Miami",
+    "address": "7415 NW 54th Street",
+    "postalCode": "33166",
+    "website": "https://www.miamikitchenincubator.com/",
+    "phone": "786-677-9762",
+    "email": "contact@miamikitchenincubator.com",
+    "types": ["food-truck", "catering", "bakery", "ghost"],
+    "pricingModels": ["monthly"],
+    "amenities": ["storage", "gray-water"],
+    "amenityNotes": [
+      "Food truck membership includes commissary registry, wastewater dumping, and potable water.",
+      "Refrigerated or dry storage can be added. Extra shelves are rented monthly when available.",
+      "The site lists caterers, bakers, food trucks, and ghost kitchens among member types."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The food truck membership page describes included services and does not publish dollar rates."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The site asks operators to call and schedule a tour. It does not publish openings or a waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Miami shared-kitchen incubator with a food-truck commissary membership covering registry, wastewater dumping, and potable water.",
+    "sources": [
+      { "label": "Miami Kitchen Incubator", "url": "https://www.miamikitchenincubator.com/" },
+      { "label": "Miami Kitchen Incubator food truck membership", "url": "https://www.miamikitchenincubator.com/foodtrucks-membership-mki" }
+    ],
+    "ruleIds": ["florida"]
+  },
+  {
+    "slug": "center-for-culinary-enterprises",
+    "name": "Center for Culinary Enterprises",
+    "city": "Philadelphia",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "metro": "Philadelphia",
+    "address": "310 South 48th Street",
+    "postalCode": "19143",
+    "website": "https://centerforculinaryenterprises.com/",
+    "types": ["food-truck", "bakery", "catering"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage"],
+    "amenityNotes": [
+      "Member storage includes freezer, refrigerated, and dry cages or shelves, subject to availability.",
+      "Licensed catering and bakery kitchens.",
+      "CCE signs City commissary paperwork for trucks and carts only while membership and the yearly food truck fee are current.",
+      "Published kitchen hours: Monday–Friday 7am–7pm, Saturday 8am–4pm, Sunday 8am–1pm."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Membership from $400/month; truck fee $2,000/year",
+    "pricingNotes": [
+      "Fees page: Scaling and Growth $400/month with 10 hours, Maturing Business $1,000/month with 25 hours, Accelerating $1,500/month with 40 hours.",
+      "Additional hours $40/hour, or $37.50/hour on the top tier. Supply fee $60/month. Annual administrative fee $200.",
+      "Food trucks and carts pay a $2,000 yearly fee on top of a membership.",
+      "The fees page labels these as 2026–27 rates for new members, effective January 1, 2027, and says figures are not a final quote."
+    ],
+    "pricingSourceUrl": "https://centerforculinaryenterprises.com/fees",
+    "availability": {
+      "status": "unknown",
+      "note": "CCE says it is selective, kitchen capacity is limited, and applying does not guarantee a space.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A West Philadelphia shared-use kitchen with published membership rates, storage fees, and a food-truck commissary plan.",
+    "sources": [
+      { "label": "CCE fees", "url": "https://centerforculinaryenterprises.com/fees" },
+      { "label": "CCE food truck commissary", "url": "https://centerforculinaryenterprises.com/food-truck-commissary-philadelphia" }
+    ],
+    "ruleIds": ["philadelphia"]
+  },
+  {
+    "slug": "culinary-collective-philadelphia",
+    "name": "Culinary Collective",
+    "city": "Philadelphia",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "metro": "Philadelphia",
+    "address": "5401 Tacony Street, BLDG 38 + BLDG 39",
+    "postalCode": "19137",
+    "website": "https://www.culinarycollective.co/",
+    "types": ["food-truck", "catering", "bakery", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["storage", "food-truck-parking", "gray-water", "access-24-7"],
+    "amenityNotes": [
+      "Food truck membership includes grease and oil disposal, gray water dump, clean water fill-up, and a truck cleaning area.",
+      "Food truck parking with power is an additional monthly fee.",
+      "24/7 access. Coworking spaces include lockable dry, cold, and freezer storage.",
+      "Cook pods are described as dedicated cooking stations, including a delivery-only pickup area."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The official site says memberships use a set monthly fee and asks prospective members to contact the kitchen. It does not publish dollar amounts on the page checked."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The site says spaces are limited to a set number of members and asks interested businesses to contact the kitchen.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Frankford Arsenal commissary with coworking kitchens, cook pods, private kitchens, and food-truck servicing.",
+    "sources": [
+      { "label": "Culinary Collective", "url": "https://www.culinarycollective.co/" }
+    ],
+    "ruleIds": ["philadelphia"]
+  },
+  {
+    "slug": "prep-atlanta-marjan",
+    "name": "PREP Atlanta, Marjan Drive",
+    "city": "Atlanta",
+    "state": "GA",
+    "stateName": "Georgia",
+    "metro": "Atlanta",
+    "address": "3300 Marjan Drive",
+    "postalCode": "30340",
+    "website": "https://www.prepkitchens.com/",
+    "phone": "470-448-4094",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["access-24-7"],
+    "amenityNotes": [
+      "PREP describes dedicated daily stations with 24/7 access, hourly shared kitchens, and private kitchens.",
+      "Georgia mobile-food rules generally require a permit holder's own base of operation. Confirm with the county health department before using any shared kitchen as a food-truck base."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The current PREP homepage does not publish dollar rates for this location."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The homepage asks operators to call and does not publish openings.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A PREP location in Atlanta offering dedicated stations, hourly shared kitchens, and private kitchens.",
+    "sources": [
+      { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
+    ],
+    "ruleIds": ["georgia"]
+  },
+  {
+    "slug": "prep-atlanta-perkerson",
+    "name": "PREP Atlanta, Perkerson Road",
+    "city": "Atlanta",
+    "state": "GA",
+    "stateName": "Georgia",
+    "metro": "Atlanta",
+    "address": "1990 Perkerson Road SW",
+    "postalCode": "30310",
+    "website": "https://www.prepkitchens.com/",
+    "phone": "470-448-4094",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["access-24-7"],
+    "amenityNotes": [
+      "Listed by PREP as an Atlanta location.",
+      "Confirm current kitchen formats, storage, and whether the site can serve as a permitted mobile base with PREP and the county health department."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "Current dollar rates are not published on the PREP homepage checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings status is published on the PREP homepage.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A PREP commercial kitchen location on Perkerson Road in southwest Atlanta.",
+    "sources": [
+      { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
+    ],
+    "ruleIds": ["georgia"]
+  },
+  {
+    "slug": "prep-tucker",
+    "name": "PREP Tucker",
+    "city": "Tucker",
+    "state": "GA",
+    "stateName": "Georgia",
+    "metro": "Atlanta",
+    "address": "1927 Lakeside Parkway",
+    "postalCode": "30084",
+    "website": "https://www.prepkitchens.com/",
+    "phone": "470-448-4094",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["access-24-7"],
+    "amenityNotes": [
+      "Listed by PREP as a Tucker location in the Atlanta metro.",
+      "Confirm kitchen format and health-department suitability directly."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "Current dollar rates are not published on the PREP homepage checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings status is published on the PREP homepage.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A PREP kitchen location in Tucker, northeast of Atlanta.",
+    "sources": [
+      { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
+    ],
+    "ruleIds": ["georgia"]
+  },
+  {
+    "slug": "atlanta-shared-kitchen",
+    "name": "Atlanta Shared Kitchen",
+    "city": "Peachtree Corners",
+    "state": "GA",
+    "stateName": "Georgia",
+    "metro": "Atlanta",
+    "address": "6899 Peachtree Industrial Blvd, Suite D",
+    "postalCode": "30092",
+    "website": "https://atlantasharedkitchen.com/",
+    "phone": "404-942-8555",
+    "types": ["bakery"],
+    "pricingModels": ["monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "24/7 access with a secured entry system.",
+      "Dry and cold storage, with extra charges depending on the plan.",
+      "The membership page says the kitchen does not accept food trucks, food trailers, or food carts, and has limited memberships for some catering and meal-prep businesses."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Plans from $350/month",
+    "pricingNotes": [
+      "Membership page: 20-hour plan $350/month, 40-hour plan $700/month, 60-hour plan $1,050/month.",
+      "The page text and hour labels are not fully consistent, so confirm included hours with the kitchen.",
+      "A chef-preneur office plan is listed at $155/month and does not include kitchen use."
+    ],
+    "pricingSourceUrl": "https://atlantasharedkitchen.com/membership",
+    "availability": {
+      "status": "unknown",
+      "note": "The membership page says catering and meal-prep memberships are very limited. It does not publish a formal waitlist.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A Peachtree Corners shared kitchen with published monthly plans. It does not accept food trucks, trailers, or carts.",
+    "restrictions": [
+      "Does not accept food trucks, food trailers, or food carts."
+    ],
+    "sources": [
+      { "label": "Atlanta Shared Kitchen membership", "url": "https://atlantasharedkitchen.com/membership" }
+    ],
+    "ruleIds": ["georgia"]
+  },
+  {
+    "slug": "prep-dallas",
+    "name": "PREP Dallas",
+    "city": "Dallas",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Dallas",
+    "address": "1499 Regal Row",
+    "postalCode": "75247",
+    "website": "https://www.prepkitchens.com/",
+    "phone": "469-317-1714",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["access-24-7"],
+    "amenityNotes": [
+      "PREP describes dedicated daily stations with 24/7 access, hourly shared kitchens, and private kitchens across its locations.",
+      "Confirm storage, truck servicing, and current format for this Dallas address with PREP."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "Current dollar rates are not published on the PREP homepage checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings status is published on the PREP homepage.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A PREP commercial kitchen location on Regal Row in Dallas.",
+    "sources": [
+      { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "prep-austin",
+    "name": "PREP Austin",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Austin",
+    "address": "1300 E Anderson Ln, Building D",
+    "postalCode": "78752",
+    "website": "https://www.prepkitchens.com/",
+    "phone": "737-248-1448",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["access-24-7"],
+    "amenityNotes": [
+      "Listed by PREP as an Austin location.",
+      "Confirm storage, mobile servicing, and current rates with PREP."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "Current dollar rates are not published on the PREP homepage checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings status is published on the PREP homepage.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A PREP commercial kitchen location on East Anderson Lane in Austin.",
+    "sources": [
+      { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "prep-houston",
+    "name": "PREP Houston",
+    "city": "Houston",
+    "state": "TX",
+    "stateName": "Texas",
+    "metro": "Houston",
+    "address": "11300 Richmond Ave",
+    "postalCode": "77082",
+    "website": "https://www.prepkitchens.com/",
+    "phone": "346-608-0909",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["access-24-7"],
+    "amenityNotes": [
+      "Listed by PREP as a Houston location.",
+      "Confirm storage, mobile servicing, and current rates with PREP."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "Current dollar rates are not published on the PREP homepage checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings status is published on the PREP homepage.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A PREP commercial kitchen location on Richmond Avenue in Houston.",
+    "sources": [
+      { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
+    ],
+    "ruleIds": ["texas"]
+  },
+  {
+    "slug": "prep-scottsdale",
+    "name": "PREP Scottsdale",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "stateName": "Arizona",
+    "metro": "Phoenix",
+    "address": "7127 E Shea Blvd",
+    "postalCode": "85254",
+    "website": "https://www.prepkitchens.com/",
+    "phone": "602-833-2524",
+    "types": ["catering", "ghost"],
+    "pricingModels": ["hourly", "monthly", "dedicated"],
+    "amenities": ["access-24-7"],
+    "amenityNotes": [
+      "Listed by PREP as a Scottsdale location in the Phoenix metro.",
+      "Confirm storage, mobile servicing, and local health rules with PREP and Maricopa County."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "Current dollar rates are not published on the PREP homepage checked for this listing."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "No openings status is published on the PREP homepage.",
+      "lastVerified": "2026-12-20"
+    },
+    "summary": "A PREP commercial kitchen location on East Shea Boulevard in Scottsdale.",
+    "sources": [
+      { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
+    ],
+    "ruleIds": []
+  }
+]

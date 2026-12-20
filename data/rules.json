@@ -1,0 +1,267 @@
+[
+  {
+    "id": "nyc",
+    "slug": "new-york-city",
+    "title": "New York City mobile food commissary rules",
+    "jurisdiction": "New York City",
+    "states": ["NY"],
+    "cities": ["New York", "Brooklyn"],
+    "agency": "NYC Department of Health and Mental Hygiene",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "A permitted food cart or truck must be cleaned, serviced, and stored at a Health Department approved facility, such as a commissary, depot, or approved alternative.",
+      "Units must be stored at the facility when not in use and returned at least once each day for cleaning and maintenance.",
+      "Permit holders must provide a Commissary Agreement at the pre-permit inspection and notify the Health Department within 10 days if the agreement changes.",
+      "A shared kitchen operator needs a Non-Retail Food Processing Establishment permit. A person preparing food to sell from a shared kitchen generally needs their own Food Protection Certificate and Food Service Establishment permit."
+    ],
+    "sources": [
+      { "label": "NYC Health: Mobile and temporary food vendors", "url": "https://www.nyc.gov/site/doh/business/food-operators/mobile-and-temporary-food-vendors.page" },
+      { "label": "NYC Health commissary map", "url": "https://a816-dohbesp.nyc.gov/IndicatorPublic/commissaries/" },
+      { "label": "NYC Business: Shared kitchens", "url": "https://nyc-business.nyc.gov/nycbusiness/description/shared-kitchens" }
+    ]
+  },
+  {
+    "id": "chicago",
+    "slug": "chicago",
+    "title": "Chicago shared kitchen and food truck rules",
+    "jurisdiction": "Chicago",
+    "states": ["IL"],
+    "cities": ["Chicago"],
+    "agency": "City of Chicago Business Affairs and Consumer Protection, with Chicago Department of Public Health",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Anyone who uses a licensed shared kitchen needs a Shared Kitchen User license, either long-term for two years or short-term for up to 90 days.",
+      "Mobile food licensees must also hold a Shared Kitchen User license so the vehicle or cart can be serviced at a licensed commissary kitchen.",
+      "Food sold from a mobile vehicle or cart, and food prepared on a food truck, may not be prepared or stored in a home. It must come from a licensed brick-and-mortar establishment such as a commissary.",
+      "Food truck applicants must name the commissary where the vehicle will be cleaned, serviced, and stored, and provide a signed commissary letter of intent dated within the last 30 days."
+    ],
+    "sources": [
+      { "label": "City of Chicago: Shared Kitchen", "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/sharedkitchen.html" },
+      { "label": "City of Chicago: Mobile Food", "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/mobilefood.html" },
+      { "label": "City of Chicago: Food Trucks", "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/foodtrucks.html" }
+    ]
+  },
+  {
+    "id": "los-angeles-county",
+    "slug": "los-angeles-county",
+    "title": "Los Angeles County mobile food facility commissary rules",
+    "jurisdiction": "Los Angeles County",
+    "states": ["CA"],
+    "cities": ["Los Angeles"],
+    "agency": "Los Angeles County Department of Public Health, Environmental Health",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "California law generally requires mobile food facilities to operate with a commissary, mobile support unit, or other facility approved by the enforcement agency, with limited exceptions.",
+      "Los Angeles County says a permit is not issued until the commissary location is verified and approved, and storage of the mobile unit or food at home is not approved.",
+      "A commissary is where food and supplies may be stored, food prepared, utensils cleaned, liquid and solid waste disposed of, and potable water obtained.",
+      "Permit applications ask for a commissary contract dated within the past 30 days."
+    ],
+    "sources": [
+      { "label": "California Health and Safety Code section 114295", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=114295." },
+      { "label": "LA County plan check guide for mobile food facilities", "url": "http://ph.lacounty.gov/eh/docs/inspection/plan-check-operational-guide-mff-msu-en.pdf" },
+      { "label": "LA County mobile food facility supplemental application", "url": "http://publichealth.lacounty.gov/eh/docs/permit/public-health-permit-license-supplemental-application-mobile-food-facility.pdf" }
+    ]
+  },
+  {
+    "id": "san-francisco",
+    "slug": "san-francisco",
+    "title": "San Francisco mobile food facility commissary rules",
+    "jurisdiction": "San Francisco",
+    "states": ["CA"],
+    "cities": ["San Francisco"],
+    "agency": "San Francisco Department of Public Health",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "SFDPH defines a commissary as a permitted food facility approved for a mobile food facility to use for storage, cleaning, servicing, and preparing food.",
+      "A commissary may be a permitted food facility in San Francisco, or in another county if that county's health inspector signs off.",
+      "California Retail Food Code generally requires mobile food facilities to report to a commissary or other approved facility daily, and to be stored at a commissary or other approved location.",
+      "SFDPH does not approve street vending locations; those approvals come from other city agencies."
+    ],
+    "sources": [
+      { "label": "SF.gov: Mobile food facility FAQ", "url": "https://www.sf.gov/information--frequently-asked-questions-about-mobile-food-facilities" },
+      { "label": "California Health and Safety Code section 114295", "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=114295." }
+    ]
+  },
+  {
+    "id": "washington-dc",
+    "slug": "washington-dc",
+    "title": "Washington, DC mobile food depot rules",
+    "jurisdiction": "Washington, DC",
+    "states": ["DC"],
+    "cities": ["Washington"],
+    "agency": "DC Health",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Every mobile food vending unit needs a licensed or inspected support facility, called a depot, and a signed depot agreement with the application.",
+      "Food and equipment may not be stored or prepared at a private residence.",
+      "The depot should support food preparation, storage, water, warewashing, waste disposal, and overnight parking, or the vendor must document an approved secure parking lot.",
+      "Businesses operating out of a shared kitchen must be separately licensed and inspected. They cannot work under the shared kitchen's license. A mobile vendor using a shared kitchen as a depot still needs a DC Health mobile vending application signed by the kitchen."
+    ],
+    "sources": [
+      { "label": "DC Health: Mobile food vending", "url": "https://dchealth.dc.gov/publication/mobile-food-vending" },
+      { "label": "DC Health: Guidance for shared kitchens", "url": "https://dchealth.dc.gov/page/guidance-shared-kitchens-food-manufacturers" }
+    ]
+  },
+  {
+    "id": "boston",
+    "slug": "boston",
+    "title": "Boston mobile food commissary rules",
+    "jurisdiction": "Boston",
+    "states": ["MA"],
+    "cities": ["Boston", "Dorchester"],
+    "agency": "City of Boston Inspectional Services and the Mobile Food Truck ordinance",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Boston defines a mobile food commissary as a licensed food establishment that a mobile food truck reports to twice daily for food, supplies, cleaning, and sanitizing.",
+      "Inspectional Services requires a letter on the commissary's letterhead granting permission to report twice daily, plus a copy of the commissary's permit.",
+      "The permit holder must keep a log showing the truck is serviced at least twice daily.",
+      "If the commissary is outside Boston, applicants should expect to provide that jurisdiction's permit for the kitchen."
+    ],
+    "sources": [
+      { "label": "City of Boston food truck ordinance", "url": "https://www.cityofboston.gov/foodtrucks/regulations/ordinance.asp" },
+      { "label": "City of Boston: Types of vending", "url": "https://www.cityofboston.gov/foodtrucks/regulations/typesofvending.asp" }
+    ]
+  },
+  {
+    "id": "texas",
+    "slug": "texas",
+    "title": "Texas mobile food vendor CPF and servicing rules",
+    "jurisdiction": "Texas",
+    "states": ["TX"],
+    "cities": ["Austin", "Houston", "Dallas", "San Antonio", "Missouri City"],
+    "agency": "Texas Department of State Health Services",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Beginning July 1, 2026, mobile food vendors must be licensed by Texas DSHS to operate a food vending vehicle in Texas.",
+      "Unless exempt, a food vending vehicle must operate from a central preparation facility or other fixed establishment and report there for supplies, cleaning, and servicing.",
+      "A central preparation facility is where food is prepared, stored, and wrapped; the vehicle gets fresh water and ice; wastewater is disposed of; and equipment that cannot be washed on the vehicle is cleaned and sanitized.",
+      "If the CPF or servicing area is not owned by the vendor, a signed letter of authorization is required. A private residence cannot be used as a CPF or servicing area. Vendors must keep a servicing log of water fills and waste disposal."
+    ],
+    "sources": [
+      { "label": "Texas DSHS: Mobile food vendors", "url": "https://www.dshs.texas.gov/retail-food-establishments/permits-retail-food-establishments/mobile-food-vendors" },
+      { "label": "Texas DSHS Mobile Food Vendor Guide", "url": "https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/mobile-food-vendor-guide.pdf" }
+    ]
+  },
+  {
+    "id": "king-county",
+    "slug": "king-county",
+    "title": "Seattle and King County commissary rules",
+    "jurisdiction": "King County",
+    "states": ["WA"],
+    "cities": ["Seattle"],
+    "agency": "Public Health – Seattle & King County",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Seattle's food business guidance says food vendors must operate out of an approved commissary kitchen within King County, or apply for an exemption.",
+      "Mobile food plan review requires a Use of Commissary/Shared Kitchen Agreement before operations begin.",
+      "King County's commissary agreement says the facility must support storage, equipment cleaning, food preparation, and servicing, with minimum plumbing that includes a 3-compartment sink, a mop sink for wastewater, and a handwash sink.",
+      "Washington rule WAC 246-215-09126 requires a written commissary agreement renewed annually, a return to the commissary at an approved frequency, and a commissary log kept for one year."
+    ],
+    "sources": [
+      { "label": "Seattle: Mobile food vending", "url": "https://www.seattle.gov/economic-development/start-a-business/food-business-handbook/mobile-food-vending" },
+      { "label": "King County mobile food permit", "url": "https://kingcounty.gov/en/dept/dph/certificates-permits-licenses/food-business-permits/mobile-food-business-permit" },
+      { "label": "WAC 246-215-09126", "url": "https://apps.leg.wa.gov/wac/default.aspx?cite=246-215-09126" }
+    ]
+  },
+  {
+    "id": "denver",
+    "slug": "denver",
+    "title": "Denver mobile food commissary rules",
+    "jurisdiction": "Denver",
+    "states": ["CO"],
+    "cities": ["Denver"],
+    "agency": "City and County of Denver",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Denver requires a licensed commissary for food trucks, trailers, and carts. Food cannot be stored, washed, cut, or prepared at home.",
+      "An approved commissary is used for food preparation, storage, dishwashing, filling clean water, and emptying dirty water tanks.",
+      "The commissary must generally be within 30 minutes or 30 miles of the intended operating area, unless the department approves otherwise.",
+      "Operators submit an Affidavit of Commissary, updated annually, before the commissary can be used for licensing."
+    ],
+    "sources": [
+      { "label": "Denver: Food trucks and carts", "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Public-Health-Environment/Public-Health-Investigations/Food-Safety/Special-Food-Businesses-Events/Food-Trucks-and-Carts" },
+      { "label": "Denver commissary operation guide", "url": "https://www.denvergov.org/files/assets/public/v/3/business-licensing/documents/commissary_operation_guide.pdf" },
+      { "label": "Denver commissary vendor list", "url": "https://www.denvergov.org/content/dam/denvergov/Portals/723/documents/Commissary_List.pdf" }
+    ]
+  },
+  {
+    "id": "philadelphia",
+    "slug": "philadelphia",
+    "title": "Philadelphia mobile vending support facility rules",
+    "jurisdiction": "Philadelphia",
+    "states": ["PA"],
+    "cities": ["Philadelphia"],
+    "agency": "Philadelphia Department of Public Health, Office of Food Protection",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "All mobile vending operations must have an approved support facility and report there at least daily for food, cleaning supplies, and servicing.",
+      "Plan review requires a Support Facility Information form, the facility's food license, and a recent inspection report.",
+      "If the support facility is outside Philadelphia, the vendor must still provide a license and recent inspection report, and the Office of Food Protection verifies approval.",
+      "The city describes a commissary or community kitchen as the place mobile and off-site food businesses prepare food and clean equipment."
+    ],
+    "sources": [
+      { "label": "Philadelphia mobile food plan review", "url": "https://www.phila.gov/documents/plan-review-for-food-businesses/" },
+      { "label": "Philadelphia: Community kitchen or commissary", "url": "https://business.phila.gov/business/food-drink/community-kitchen-or-commissary/" }
+    ]
+  },
+  {
+    "id": "florida",
+    "slug": "florida",
+    "title": "Florida mobile food dispensing vehicle commissary rules",
+    "jurisdiction": "Florida",
+    "states": ["FL"],
+    "cities": ["Miami"],
+    "agency": "Florida Department of Business and Professional Regulation",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Mobile food dispensing vehicles that are not self-sufficient must operate from an approved commissary and report there at least daily when in operation.",
+      "A self-sufficient vehicle, with onboard warewashing, handwashing, refrigeration, potable water, and liquid waste systems as defined by the rule, is exempt from the commissary requirement but may still use one.",
+      "Operators must notify DBPR of each commissary before using it, using form DBPR HR-7022.",
+      "A private residence cannot be used to obtain water, dispose of wastewater, prepare or store food, or wash equipment. DBPR says a commissary must at minimum be licensed and able to provide potable water and wastewater disposal."
+    ],
+    "sources": [
+      { "label": "DBPR: Why a commissary is required", "url": "https://myfloridalicense.custhelp.com/app/answers/detail/a_id/298/~/why-do-i-need-a-commissary-for-my-mobile-food-dispensing-vehicle-%28mfdv%29%3F" },
+      { "label": "DBPR: What services a commissary must provide", "url": "https://myfloridalicense.custhelp.com/app/answers/detail/a_id/300/~/what-services-must-my-commissary-provide%3F" },
+      { "label": "Florida rule 61C-4.0161", "url": "https://flrules.elaws.us/fac/61c-4.0161" }
+    ]
+  },
+  {
+    "id": "georgia",
+    "slug": "georgia",
+    "title": "Georgia mobile food base of operation rules",
+    "jurisdiction": "Georgia",
+    "states": ["GA"],
+    "cities": ["Atlanta", "Tucker", "Peachtree Corners"],
+    "agency": "Georgia Department of Public Health",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Georgia treats a mobile food service establishment as both the mobile unit and its base of operation, permitted through the county health department where the base is located.",
+      "A mobile unit must operate from its permitted base and report daily for supplies, fresh water, cleaning, wastewater disposal, and servicing.",
+      "DPH guidance says the permit holder must have their own base of operation. Sharing space or equipment between two permit holders is not allowed.",
+      "The minimum base, depending on the menu, includes a dump station or mop sink, a handwashing sink, and a potable water tap. Confirm with the county health department before treating a shared kitchen as a food-truck base."
+    ],
+    "sources": [
+      { "label": "Georgia DPH mobile food FAQ", "url": "https://dph.georgia.gov/document/document/mobile-food-frequency-asked-questions/download" },
+      { "label": "Georgia food service rules, Chapter 511-6-1", "url": "https://dph.georgia.gov/document/document/envhealthfoodfoodservice-rulespdf/download" }
+    ]
+  },
+  {
+    "id": "multnomah",
+    "slug": "portland-multnomah",
+    "title": "Portland and Multnomah County mobile unit commissary rules",
+    "jurisdiction": "Multnomah County",
+    "states": ["OR"],
+    "cities": ["Portland"],
+    "agency": "Multnomah County Health Department",
+    "lastVerified": "2026-12-20",
+    "highlights": [
+      "Multnomah County's mobile unit playbook says a commissary may be required depending on the unit class, menu, equipment, and whether dishwashing or food processing happens off the unit.",
+      "A commissary used for a mobile unit must be currently licensed and inspected. The playbook directs operators to the county health department to locate an approved kitchen.",
+      "Some fully contained units with adequate onboard prep, water, and wastewater arrangements may not need a commissary. That determination is made by plan review, not by the kitchen listing.",
+      "Oregon mobile food rules are also published in OAR 333-162. Confirm current requirements with Multnomah County before signing a kitchen agreement."
+    ],
+    "sources": [
+      { "label": "Multnomah County mobile unit playbook", "url": "https://multco.us/file/mobile_unit_playbook/download" }
+    ]
+  }
+]
