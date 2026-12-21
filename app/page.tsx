@@ -4,10 +4,14 @@ import { Directory } from "@/components/Directory";
 import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { ToolsModule } from "@/components/ToolsModule";
 import { kitchens, listCities, listMetros } from "@/lib/data";
-import { canonical } from "@/lib/site";
+import { socialMetadata } from "@/lib/site";
 
 export const metadata: Metadata = {
-  ...canonical("/"),
+  ...socialMetadata(
+    "/",
+    "US Shared & Commissary Kitchens Directory",
+    "Find licensed shared-use and commissary kitchens across the United States, with published rates where kitchens list them, storage and truck amenities, and local health-department rule highlights.",
+  ),
 };
 
 export default function HomePage() {

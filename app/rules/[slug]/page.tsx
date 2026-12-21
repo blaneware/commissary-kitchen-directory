@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { getRule, kitchens, rules } from "@/lib/data";
-import { canonical } from "@/lib/site";
+import { socialMetadata } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -15,11 +15,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const rule = getRule(slug);
   if (!rule) return { title: "Rulebook not found" };
-  return {
-    ...canonical(`/rules/${rule.slug}`),
-    title: rule.title,
-    description: `${rule.agency}: ${rule.highlights[0]}`,
-  };
+  return socialMetadata(
+    `/rules/${rule.slug}`,
+    rule.title,
+    `${rule.agency}: ${rule.highlights[0]}`,
+  );
 }
 
 export default async function RulePage({ params }: Props) {

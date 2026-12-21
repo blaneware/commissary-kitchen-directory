@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { rules } from "@/lib/data";
-import { canonical } from "@/lib/site";
+import { socialMetadata } from "@/lib/site";
 
 export const metadata: Metadata = {
-  ...canonical("/rules"),
-  title: "Local commissary and health-department rules",
-  description:
+  ...socialMetadata(
+    "/rules",
+    "Local commissary and health-department rules",
     "Highlights from official commissary and mobile-food rules for major US cities and states, with links to the source agencies.",
+  ),
 };
 
 export default function RulesPage() {

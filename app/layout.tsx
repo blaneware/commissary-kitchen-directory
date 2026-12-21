@@ -1,22 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { affiliates } from "@/lib/data";
-import { siteUrl } from "@/lib/site";
+import { siteUrl, socialMetadata } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
+  description:
+    "Find licensed shared-use and commissary kitchens across the United States, with published rates where kitchens list them, storage and truck amenities, and local health-department rule highlights.",
+  ...socialMetadata(
+    "/",
+    "US Shared & Commissary Kitchens Directory",
+    "Find licensed shared-use and commissary kitchens across the United States, with published rates where kitchens list them, storage and truck amenities, and local health-department rule highlights.",
+  ),
   title: {
     default: "US Shared & Commissary Kitchens Directory",
     template: "%s · Commissary Directory",
-  },
-  description:
-    "Find licensed shared-use and commissary kitchens across the United States, with published rates where kitchens list them, storage and truck amenities, and local health-department rule highlights.",
-  openGraph: {
-    title: "US Shared & Commissary Kitchens Directory",
-    description:
-      "A public directory of real US commissary and shared kitchens for food trucks, caterers, bakers, and pop-up chefs.",
-    type: "website",
   },
 };
 

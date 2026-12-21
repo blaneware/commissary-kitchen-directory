@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { ListingForm } from "@/components/ListingForm";
-import { canonical } from "@/lib/site";
+import { socialMetadata } from "@/lib/site";
 
 export const metadata: Metadata = {
-  ...canonical("/list-your-kitchen"),
-  title: "List your kitchen or update availability",
-  description:
+  ...socialMetadata(
+    "/list-your-kitchen",
+    "List your kitchen or update availability",
     "Ask to add a shared or commissary kitchen, or send a rate and availability update for review.",
+  ),
 };
 
 export default function ListKitchenPage() {

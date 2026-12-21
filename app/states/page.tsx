@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { listStates } from "@/lib/data";
-import { canonical } from "@/lib/site";
+import { socialMetadata } from "@/lib/site";
 
 export const metadata: Metadata = {
-  ...canonical("/states"),
-  title: "Commissary kitchens by state",
-  description: "Browse shared-use and commissary kitchens by US state.",
+  ...socialMetadata(
+    "/states",
+    "Commissary kitchens by state",
+    "Browse shared-use and commissary kitchens by US state.",
+  ),
 };
 
 export default function StatesPage() {

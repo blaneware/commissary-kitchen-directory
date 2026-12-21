@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { kitchens, rules } from "@/lib/data";
-import { canonical } from "@/lib/site";
+import { socialMetadata } from "@/lib/site";
 
 export const metadata: Metadata = {
-  ...canonical("/about"),
-  title: "About the directory data",
-  description: "How this commissary directory sources kitchens, rates, availability, and local rules.",
+  ...socialMetadata(
+    "/about",
+    "About the directory data",
+    "How this commissary directory sources kitchens, rates, availability, and local rules.",
+  ),
 };
 
 export default function AboutPage() {

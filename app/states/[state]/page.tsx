@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { kitchensInState, listCities, listStates, rules } from "@/lib/data";
-import { canonical } from "@/lib/site";
+import { socialMetadata } from "@/lib/site";
 
 type Props = { params: Promise<{ state: string }> };
 
@@ -14,11 +14,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { state } = await params;
   const match = listStates().find((item) => item.slug === state);
   if (!match) return { title: "State not found" };
-  return {
-    ...canonical(`/states/${match.slug}`),
-    title: `Commissary kitchens in ${match.name}`,
-    description: `Shared-use and commissary kitchens listed in ${match.name}, with pricing notes and local rule highlights.`,
-  };
+  return socialMetadata(
+    `/states/${match.slug}`,
+    `Commissary kitchens in ${match.name}`,
+    `Shared-use and commissary kitchens listed in ${match.name}, with pricing notes and local rule highlights.`,
+  );
 }
 
 export default async function StatePage({ params }: Props) {
