@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { citySlug, getKitchen, kitchens, rulesForKitchen, stateSlug } from "@/lib/data";
 import { AMENITY_LABELS, AVAILABILITY_LABELS, PRICING_LABELS, TYPE_LABELS } from "@/lib/labels";
+import { canonical } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -16,6 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const kitchen = getKitchen(slug);
   if (!kitchen) return { title: "Kitchen not found" };
   return {
+    ...canonical(`/kitchens/${kitchen.slug}`),
     title: `${kitchen.name} in ${kitchen.city}, ${kitchen.state}`,
     description: `${kitchen.name} is a shared or commissary kitchen at ${kitchen.address}, ${kitchen.city}, ${kitchen.state}. ${kitchen.pricingSummary}. ${kitchen.summary}`,
   };

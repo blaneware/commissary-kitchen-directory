@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { kitchensInCity, listCities, rules } from "@/lib/data";
+import { canonical } from "@/lib/site";
 
 type Props = { params: Promise<{ state: string; city: string }> };
 
@@ -15,6 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (kitchens.length === 0) return { title: "City not found" };
   const place = `${kitchens[0].city}, ${kitchens[0].state}`;
   return {
+    ...canonical(`/cities/${state}/${city}`),
     title: `Commissary kitchens in ${place}`,
     description: `Shared and commissary kitchens in ${place}, including published rates where available, amenities, and local health-department rule highlights.`,
   };

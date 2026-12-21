@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { kitchens, rules } from "@/lib/data";
+import { canonical } from "@/lib/site";
 
 export const metadata: Metadata = {
+  ...canonical("/about"),
   title: "About the directory data",
   description: "How this commissary directory sources kitchens, rates, availability, and local rules.",
 };

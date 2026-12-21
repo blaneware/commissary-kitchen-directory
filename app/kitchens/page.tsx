@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Directory } from "@/components/Directory";
 import { kitchens, listMetros } from "@/lib/data";
+import { canonical } from "@/lib/site";
 
 export const metadata: Metadata = {
+  ...canonical("/kitchens"),
   title: "Shared and commissary kitchens",
   description:
     "Search US shared-use and commissary kitchens by state, metro, kitchen type, pricing model, amenities, and availability.",

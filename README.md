@@ -24,7 +24,7 @@ env -u DATABASE_URL npm run dev
 
 The app listens on port 4317. Listing requests use Postgres when `DATABASE_URL` is set, and a local PGlite database otherwise.
 
-Set `SITE_URL` to the public origin, with no trailing slash, so canonical tags, `robots.txt`, and the sitemap use that host. If it is unset, those files use `http://127.0.0.1:4317`.
+Canonical tags, `robots.txt`, and the sitemap use the public site URL `https://commissary-directory.apps.grok.bot`.
 
 ## Production build
 

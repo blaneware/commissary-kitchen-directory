@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { ListingForm } from "@/components/ListingForm";
+import { canonical } from "@/lib/site";
 
 export const metadata: Metadata = {
+  ...canonical("/list-your-kitchen"),
   title: "List your kitchen or update availability",
   description:
     "Ask to add a shared or commissary kitchen, or send a rate and availability update for review.",

@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Directory } from "@/components/Directory";
 import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { ToolsModule } from "@/components/ToolsModule";
 import { kitchens, listCities, listMetros } from "@/lib/data";
+import { canonical } from "@/lib/site";
+
+export const metadata: Metadata = {
+  ...canonical("/"),
+};
 
 export default function HomePage() {
   const cities = listCities().slice(0, 8);
