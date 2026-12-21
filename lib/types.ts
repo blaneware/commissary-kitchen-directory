@@ -63,5 +63,8 @@ export type AffiliateTool = {
 
 export type AffiliateConfig = {
   disclosure: string;
+  partnerDisclosure: string;
+  footerDisclosure: string;
+  toastReferralUrl: string;
   tools: AffiliateTool[];
 };

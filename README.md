@@ -4,7 +4,7 @@ A public directory of genuine US shared-use and commissary kitchens, with publis
 
 ## Data
 
-Kitchen records live in `data/kitchens.json`. Local rulebooks live in `data/rules.json`. Affiliate tools and referral URLs live in `data/affiliates.json`.
+Kitchen records live in `data/kitchens.json`. Local rulebooks live in `data/rules.json`. Affiliate tools and referral URLs live in `data/affiliates.json`. The Toast Advocates referral URL is `toastReferralUrl` and must stay exactly `https://toast.partner-experience.com/r/R-BQTM-YQQZ`.
 
 To add or update a kitchen:
 

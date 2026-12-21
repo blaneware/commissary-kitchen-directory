@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { getRule, kitchens, rules } from "@/lib/data";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -67,6 +68,9 @@ export default async function RulePage({ params }: Props) {
           </div>
         </section>
       ) : null}
+      <section className="section">
+        <ToastPartnerCard />
+      </section>
     </div>
   );
 }

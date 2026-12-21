@@ -3,7 +3,7 @@ import { ToolsModule } from "@/components/ToolsModule";
 
 export const metadata: Metadata = {
   title: "Tools for food entrepreneurs",
-  description: "Hotplate, Toast, and Square links for food businesses, with a clear referral disclosure.",
+  description: "Hotplate, Toast, and Square links for food businesses, with a clear referral disclosure. Toast is a partner link.",
 };
 
 export default function ToolsPage() {

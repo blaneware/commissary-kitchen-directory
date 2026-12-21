@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Directory } from "@/components/Directory";
+import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { ToolsModule } from "@/components/ToolsModule";
 import { kitchens, listCities, listMetros } from "@/lib/data";
 
@@ -26,6 +27,10 @@ export default function HomePage() {
       </section>
 
       <Directory kitchens={kitchens} metros={listMetros()} />
+
+      <section className="section">
+        <ToastPartnerCard />
+      </section>
 
       <section className="section">
         <h2>City guides</h2>

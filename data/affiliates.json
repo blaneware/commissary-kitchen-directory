@@ -1,5 +1,8 @@
 {
   "disclosure": "Some links in Tools for Food Entrepreneurs are referral links. If you sign up through one, this directory may receive a referral credit. These tools are not paid kitchen listings.",
+  "partnerDisclosure": "Partner link: we may earn a referral bonus at no extra cost to you.",
+  "footerDisclosure": "Some outbound links, including the Toast POS recommendation, are partner links. We may earn a referral bonus at no extra cost to you.",
+  "toastReferralUrl": "https://toast.partner-experience.com/r/R-BQTM-YQQZ",
   "tools": [
     {
       "id": "hotplate",
@@ -13,7 +16,7 @@
       "name": "Toast",
       "summary": "Point of sale, online ordering, and restaurant operations software used by many food businesses.",
       "url": "https://pos.toasttab.com/",
-      "referralUrl": ""
+      "referralUrl": "https://toast.partner-experience.com/r/R-BQTM-YQQZ"
     },
     {
       "id": "square",

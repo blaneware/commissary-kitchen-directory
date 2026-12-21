@@ -254,12 +254,35 @@ textarea { min-height: 120px; resize: vertical; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 
+.partner-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.partner-card h2 { margin-bottom: 8px; }
+.partner-card.compact h2 { font-size: 1.25rem; }
+.partner-card p { margin: 0 0 14px; color: var(--muted); }
+.partner-card .button { margin-bottom: 12px; }
+.partner-disclosure {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   margin-top: 40px;
   padding: 28px 0 40px;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.footer-disclosure {
+  margin: 18px auto 0;
+  font-size: 0.86rem;
 }
 
 .footer-grid {

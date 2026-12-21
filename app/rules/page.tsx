@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { rules } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -28,6 +29,9 @@ export default function RulesPage() {
           </Link>
         ))}
       </div>
+      <section className="section">
+        <ToastPartnerCard />
+      </section>
     </div>
   );
 }

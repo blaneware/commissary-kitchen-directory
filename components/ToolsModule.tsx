@@ -16,7 +16,11 @@ export function ToolsModule({ compact = false }: { compact?: boolean }) {
             <h3>{tool.name}</h3>
             <p>{tool.summary}</p>
             <p>
-              <a href={affiliateHref(tool)} rel="noopener noreferrer sponsored">
+              <a
+                href={affiliateHref(tool)}
+                target={tool.referralUrl ? "_blank" : undefined}
+                rel={tool.referralUrl ? "sponsored noopener noreferrer" : "noopener noreferrer"}
+              >
                 Visit {tool.name}
               </a>
             </p>

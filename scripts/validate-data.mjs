@@ -30,6 +30,16 @@ for (const kitchen of kitchens) {
 if (!affiliates.disclosure || !Array.isArray(affiliates.tools) || affiliates.tools.length < 3) {
   errors.push("affiliates.json is incomplete");
 }
+if (affiliates.toastReferralUrl !== "https://toast.partner-experience.com/r/R-BQTM-YQQZ") {
+  errors.push("toastReferralUrl must stay the exact Toast Advocates referral URL");
+}
+if (!affiliates.partnerDisclosure || !affiliates.footerDisclosure) {
+  errors.push("affiliate disclosures are required");
+}
+const toast = affiliates.tools.find((tool) => tool.id === "toast");
+if (!toast || toast.referralUrl !== affiliates.toastReferralUrl) {
+  errors.push("Toast tool referralUrl must match toastReferralUrl");
+}
 
 if (errors.length) {
   console.error(errors.join("\n"));

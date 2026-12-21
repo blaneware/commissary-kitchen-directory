@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ToastPartnerCard } from "@/components/ToastPartnerCard";
 import { citySlug, getKitchen, kitchens, rulesForKitchen, stateSlug } from "@/lib/data";
 import { AMENITY_LABELS, AVAILABILITY_LABELS, PRICING_LABELS, TYPE_LABELS } from "@/lib/labels";
 
@@ -171,6 +172,7 @@ export default async function KitchenPage({ params }: Props) {
               ))}
             </ul>
           </section>
+          <ToastPartnerCard compact />
         </aside>
       </div>
     </div>

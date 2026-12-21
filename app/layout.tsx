@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { affiliates } from "@/lib/data";
 import { siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -35,6 +36,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/rules">Local rules</Link>
               <Link href="/tools">Tools</Link>
               <Link href="/list-your-kitchen">List a kitchen</Link>
+              <a href="mailto:bwareracing@gmail.com?subject=Commissary%20Directory%20Featured%20Listing">
+                Get Featured / Partner With Us
+              </a>
             </nav>
           </div>
         </header>
@@ -52,6 +56,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div>
               <Link href="/featured">Featured listing</Link>
               <br />
+              <a href="mailto:bwareracing@gmail.com?subject=Commissary%20Directory%20Featured%20Listing">
+                Get Featured / Partner With Us
+              </a>
+              <br />
               <Link href="/about">About the data</Link>
               <br />
               <Link href="/list-your-kitchen">Update availability</Link>
@@ -62,6 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/tools">Tools for food entrepreneurs</Link>
             </div>
           </div>
+          <p className="wrap footer-disclosure">{affiliates.footerDisclosure}</p>
         </footer>
       </body>
     </html>
