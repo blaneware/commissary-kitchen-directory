@@ -1303,5 +1303,207 @@
       { "label": "PREP kitchens", "url": "https://www.prepkitchens.com/" }
     ],
     "ruleIds": []
+  },
+  {
+    "slug": "le-gourmet-factory-englewood",
+    "name": "Le Gourmet Factory",
+    "city": "Englewood",
+    "state": "NJ",
+    "stateName": "New Jersey",
+    "metro": "New York City / Northern NJ",
+    "address": "176A S Van Brunt St",
+    "postalCode": "07631",
+    "website": "https://www.legourmetfactory.com/pages/kitchens",
+    "phone": "201-408-5471",
+    "email": "info@legourmetfactory.com",
+    "types": ["bakery", "catering"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Six Board of Health certified commercial kitchens, booked privately by the hour.",
+      "Members have 24/7 keycard access.",
+      "Storage includes dry shelf, walk-in fridge, and walk-in freezer space.",
+      "Kitchens list convection ovens, 36-inch ranges, deep fryers, and griddles. One bakery is garlic- and onion-free."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Prep $20/hr; bakery $30/hr; hot line $40/hr",
+    "pricingNotes": [
+      "The kitchens page lists prep stations at $20/hour by day, bakery stations at $30/hour by day, and hot line or catering stations at $40/hour by day.",
+      "Night hours from 7pm to 7am are listed at 40% off.",
+      "Booked hours draw against a monthly incubator membership credit.",
+      "The homepage lists Starter at $300/month, Builder at $600/month, and Producer at $1,200/month, with yearly billing discounts.",
+      "Confirm current rates with Le Gourmet Factory before relying on these published figures."
+    ],
+    "pricingSourceUrl": "https://www.legourmetfactory.com/pages/kitchens",
+    "availability": {
+      "status": "unknown",
+      "note": "The kitchens page does not publish current openings or a waitlist.",
+      "lastVerified": "2026-12-21"
+    },
+    "summary": "Six Board of Health certified commercial kitchens in Englewood, booked privately by the hour for bakery, prep, and hot-line work.",
+    "sources": [
+      { "label": "Le Gourmet Factory kitchens", "url": "https://www.legourmetfactory.com/pages/kitchens" },
+      { "label": "Le Gourmet Factory", "url": "https://www.legourmetfactory.com/" },
+      { "label": "Le Gourmet Factory contact", "url": "https://www.legourmetfactory.com/pages/contact" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "foodie-hall-cherry-hill",
+    "name": "Foodie Hall",
+    "city": "Cherry Hill",
+    "state": "NJ",
+    "stateName": "New Jersey",
+    "metro": "Philadelphia / South Jersey",
+    "address": "1931 Olney Avenue, Suite 200",
+    "postalCode": "08003",
+    "website": "https://www.foodiehall.com/",
+    "phone": "609-240-7590",
+    "email": "foodiehall1@gmail.com",
+    "types": ["food-truck", "catering", "ghost"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Licensed 5,000-square-foot shared commissary kitchen for food trucks, caterers, meal prep, and delivery.",
+      "24/7 kitchen access.",
+      "Walk-in coolers and freezers, plus dry storage.",
+      "Commercial ovens, stoves, grills, fryers, and mixers. The homepage describes 21-camera CCTV coverage."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The FAQ says rates vary by time and membership, with hourly, daily, and monthly rentals, and asks operators to contact the kitchen for pricing.",
+      "The homepage asks new businesses to email the kitchen or apply through The Food Corridor."
+    ],
+    "availability": {
+      "status": "openings",
+      "note": "The homepage says Foodie Hall is now onboarding new businesses.",
+      "lastVerified": "2026-12-21"
+    },
+    "summary": "A 5,000-square-foot licensed shared commissary kitchen in Cherry Hill for food trucks, caterers, meal prep, and delivery kitchens.",
+    "sources": [
+      { "label": "Foodie Hall", "url": "https://www.foodiehall.com/" },
+      { "label": "Foodie Hall FAQ", "url": "https://www.foodiehall.com/faq" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "bubbies-kitchen-bellingham",
+    "name": "Bubbie's Kitchen",
+    "city": "Bellingham",
+    "state": "WA",
+    "stateName": "Washington",
+    "metro": "Bellingham / Northwest Washington",
+    "address": "4163 Hannegan St. Ste. A101",
+    "postalCode": "98226",
+    "website": "https://www.bubbieskitchenbham.com/",
+    "phone": "224-280-1188",
+    "email": "bubbieskitchenllc@gmail.com",
+    "types": ["bakery", "catering"],
+    "pricingModels": [],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "Newly opened 24/7 shared commercial kitchen with six work and prep stations.",
+      "Equipment listed on the kitchen site includes freeze dryers, commercial dehydrators, a six-burner stovetop and oven, a convection oven, a commercial mixer, and a package sealer.",
+      "Storage includes a walk-in refrigerator and walk-in freezer."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The official kitchen page does not publish hourly or monthly dollar rates.",
+      "The page describes the kitchen as newly opened and asks operators to call or email."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The kitchen page says the space is now open and does not publish a current openings count or waitlist.",
+      "lastVerified": "2026-12-21"
+    },
+    "summary": "A newly opened 24/7 shared commercial kitchen in Bellingham with six prep stations, walk-in storage, and production equipment.",
+    "sources": [
+      { "label": "Bubbie's Kitchen", "url": "https://www.bubbieskitchenbham.com/" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "cookspace-dickson",
+    "name": "Cookspace",
+    "city": "Dickson",
+    "state": "TN",
+    "stateName": "Tennessee",
+    "metro": "Nashville / Middle Tennessee",
+    "address": "100 S. Mulberry St.",
+    "postalCode": "37055",
+    "website": "https://cookspacedickson.com/",
+    "phone": "336-693-4311",
+    "email": "cookspacedickson@gmail.com",
+    "types": ["food-truck", "bakery", "catering"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage", "access-24-7"],
+    "amenityNotes": [
+      "County-approved rental commercial kitchen inside Mulberry Mill, with 24/7 access.",
+      "Listed equipment includes prep tables, an oven, and a basic electric stovetop.",
+      "A cooler is available for rental storage.",
+      "Published prices include utilities, WiFi, and cleaning supplies."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "$25/hour; plans from $500/month; truck fee $25/month",
+    "pricingNotes": [
+      "The Cookspace site lists a $25 hourly drop-in rate.",
+      "Growth Plan: $500/month for 24 hours, with additional hours at $20.",
+      "Accelerator Plan: $900/month for 60 hours, with additional hours at $15.",
+      "Food truck commissary agreements are listed as a recurring $25/month invoice.",
+      "Confirm current rates with Cookspace before relying on these published figures."
+    ],
+    "pricingSourceUrl": "https://cookspacedickson.com/",
+    "availability": {
+      "status": "unknown",
+      "note": "The kitchen page does not publish current openings. It does list a Phase 2 waiting list for a future hood-vent buildout.",
+      "lastVerified": "2026-12-21"
+    },
+    "summary": "A county-approved 24/7 rental commercial kitchen in downtown Dickson for bakers, caterers, food trucks, and makers.",
+    "restrictions": [
+      "Phase 1 has no hood vent, so production that requires frying or produces a lot of grease or smoke is not a match."
+    ],
+    "sources": [
+      { "label": "Cookspace", "url": "https://cookspacedickson.com/" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "city-kitch-wesley-heights",
+    "name": "City Kitch — Wesley Heights",
+    "city": "Charlotte",
+    "state": "NC",
+    "stateName": "North Carolina",
+    "metro": "Charlotte",
+    "address": "2200 Thrift Rd",
+    "postalCode": "28208",
+    "website": "https://www.thecitykitch.com/wesley-heights",
+    "phone": "800-803-2514",
+    "email": "contactus@thecitykitch.com",
+    "types": ["food-truck", "catering", "ghost"],
+    "pricingModels": ["dedicated"],
+    "amenities": ["food-truck-parking"],
+    "amenityNotes": [
+      "Shared kitchen and private suites, with and without a commercial hood.",
+      "Food truck parking and food truck plan reviews.",
+      "Online booking portal, plus Department of Health and Department of Agriculture permitting support.",
+      "ServSafe training and linen and facility services are listed for members."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The Wesley Heights page does not publish hourly, monthly, or suite dollar rates."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The Wesley Heights page does not publish current openings or a waitlist.",
+      "lastVerified": "2026-12-21"
+    },
+    "summary": "A Charlotte shared kitchen and private-suite location with food truck parking, permitting support, and an online booking portal.",
+    "sources": [
+      { "label": "City Kitch Wesley Heights", "url": "https://www.thecitykitch.com/wesley-heights" }
+    ],
+    "ruleIds": []
   }
 ]

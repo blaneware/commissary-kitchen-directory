@@ -76,7 +76,7 @@ def main() -> None:
         draw.text((72, y), line, font=subtitle_font, fill=MUTED)
         y += 40
 
-    strip = "35+ Verified Kitchens   •   13 Local Rulebooks   •   commissary-directory.apps.grok.bot"
+    strip = "40 Verified Kitchens   •   13 Local Rulebooks   •   commissary-directory.apps.grok.bot"
     draw.text((72, 574), strip, font=strip_font, fill=CREAM)
 
     image.save("public/og-image.png", format="PNG", optimize=True)
