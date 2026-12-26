@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { kitchensInCity, listCities, rules } from "@/lib/data";
+import { kitchensInCity, listCities, rulesForCity } from "@/lib/data";
 import { socialMetadata } from "@/lib/site";
 
 type Props = { params: Promise<{ state: string; city: string }> };
@@ -27,9 +27,7 @@ export default async function CityPage({ params }: Props) {
   const kitchens = kitchensInCity(state, city);
   if (kitchens.length === 0) notFound();
   const place = kitchens[0];
-  const rulebooks = rules.filter(
-    (rule) => rule.cities.includes(place.city) || rule.states.includes(place.state),
-  );
+  const rulebooks = rulesForCity(place.city, place.state, place.stateName);
 
   return (
     <div className="wrap">

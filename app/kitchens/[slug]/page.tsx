@@ -157,7 +157,9 @@ export default async function KitchenPage({ params }: Props) {
             </p>
             <p>
               <strong>Pricing models:</strong>{" "}
-              {kitchen.pricingModels.map((model) => PRICING_LABELS[model]).join(", ")}
+              {kitchen.pricingModels.length
+                ? kitchen.pricingModels.map((model) => PRICING_LABELS[model]).join(", ")
+                : "Not published"}
             </p>
             {kitchen.phone ? <p>Phone: {kitchen.phone}</p> : null}
             {kitchen.email ? <p>Email: {kitchen.email}</p> : null}

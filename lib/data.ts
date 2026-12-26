@@ -22,6 +22,14 @@ export function rulesForKitchen(kitchen: Kitchen): Rulebook[] {
     .filter((rule): rule is Rulebook => Boolean(rule));
 }
 
+export function rulesForCity(city: string, state: string, stateName: string): Rulebook[] {
+  return rules.filter((rule) => {
+    if (rule.cities.includes(city)) return true;
+    const statewide = rule.jurisdiction === stateName || rule.jurisdiction === state;
+    return statewide && rule.states.includes(state);
+  });
+}
+
 export function stateSlug(kitchen: Kitchen): string {
   return slugify(kitchen.stateName);
 }

@@ -1505,5 +1505,214 @@
       { "label": "City Kitch Wesley Heights", "url": "https://www.thecitykitch.com/wesley-heights" }
     ],
     "ruleIds": []
+  },
+  {
+    "slug": "shared-kitchen-network-salt-lake-city",
+    "name": "Shared Kitchen Network",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "stateName": "Utah",
+    "metro": "Salt Lake City",
+    "address": "1802 Alexander Street",
+    "postalCode": "84119",
+    "website": "https://sharedkitchen.network/",
+    "phone": "385-707-7344",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["food-truck-parking", "storage", "gray-water", "access-24-7"],
+    "amenityNotes": [
+      "Open 24/7/365, with online shift booking and a door code.",
+      "Fenced food truck parking with power hookups, a gray water dump, grease disposal, and potable water refill.",
+      "Walk-in cooler and freezer, plus dry and cold storage.",
+      "Convection ovens, gas burners, mixers, proofers, and 3-compartment sinks.",
+      "A signed commissary agreement is issued at signup for health department or UDAF inspection."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "From $100/mo + $10/hr stations; food truck commissary $800/mo",
+    "pricingNotes": [
+      "The official site lists memberships from $100/month and cooking stations at a flat $10/hour.",
+      "Hourly equipment rates for approved members: Vulcan ovens $10/hr, stove and oven $10/hr, fridge #2 $3/hr, and warmer $7/hr.",
+      "Food truck commissary membership is $800/month. The tour page describes that membership as including a fenced stall, dedicated power, gray water dump, 40 kitchen hours a month, and half a shelf each of dry and cold storage.",
+      "The site lists 10 free cooking hours when signing during a tour."
+    ],
+    "pricingSourceUrl": "https://sharedkitchen.network/",
+    "availability": {
+      "status": "unknown",
+      "note": "The official site invites tours and signup, and does not publish current openings or a waitlist.",
+      "lastVerified": "2026-12-25"
+    },
+    "summary": "A Salt Lake City shared commercial kitchen and food truck commissary with 24/7 access, fenced truck parking, and a signed commissary agreement at signup.",
+    "sources": [
+      { "label": "Shared Kitchen Network", "url": "https://sharedkitchen.network/" },
+      { "label": "Shared Kitchen Network food truck tour", "url": "https://sharedkitchen.network/tour" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "fulton-commons-pittsburgh",
+    "name": "Fulton Commons",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "stateName": "Pennsylvania",
+    "metro": "Pittsburgh",
+    "address": "1546 Fulton Street",
+    "postalCode": "15233",
+    "website": "https://fultonpgh.com/shared-kitchen-pittsburgh.html",
+    "phone": "412-368-2707",
+    "email": "info@fultonpgh.com",
+    "types": ["bakery", "catering", "food-truck"],
+    "pricingModels": ["monthly", "dedicated"],
+    "amenities": ["storage", "gray-water"],
+    "amenityNotes": [
+      "Health-department licensed shared commercial kitchen of over 8,200 square feet on Pittsburgh's North Side.",
+      "Unlimited facility access and prep time. Dedicated dry and cold storage is available.",
+      "Core and Premium memberships include dedicated prep stations with built-in dry storage.",
+      "Dishwashing, a 3-compartment sink, cleaning supplies, towel service, and coworking access.",
+      "Food truck and trailer add-on includes grey water disposal, outdoor fresh water, and unlimited ice."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "Access Membership from $799/mo (+$50/mo food truck add-on)",
+    "pricingNotes": [
+      "The official site lists Access Membership starting at $799/month.",
+      "Core and Premium tiers include dedicated prep stations. The page does not publish Core or Premium dollar rates.",
+      "Optional Food Truck and Trailer Add-On is +$50/month and includes grey water disposal, outdoor fresh water access, and unlimited ice."
+    ],
+    "pricingSourceUrl": "https://fultonpgh.com/shared-kitchen-pittsburgh.html",
+    "availability": {
+      "status": "unknown",
+      "note": "The shared kitchen page does not publish current openings or a waitlist.",
+      "lastVerified": "2026-12-25"
+    },
+    "summary": "A licensed shared commercial kitchen on Pittsburgh's North Side for bakers, caterers, and food truck or trailer operators, with monthly memberships and dedicated storage.",
+    "sources": [
+      { "label": "Fulton Commons shared kitchen", "url": "https://fultonpgh.com/shared-kitchen-pittsburgh.html" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "nolavore-commissary-new-orleans",
+    "name": "Nolavore Commissary",
+    "city": "New Orleans",
+    "state": "LA",
+    "stateName": "Louisiana",
+    "metro": "New Orleans",
+    "address": "2139 Baronne St",
+    "postalCode": "70113",
+    "website": "https://nolavore.net/commissary-kitchen/",
+    "phone": "504-914-3161",
+    "email": "nolavore@gmail.com",
+    "types": ["catering", "food-truck"],
+    "pricingModels": ["hourly", "monthly"],
+    "amenities": ["storage"],
+    "amenityNotes": [
+      "Fully licensed 1,000-square-foot facility in Central City, New Orleans.",
+      "Gated, with alarm and video security, and a roll-up garage door for loading.",
+      "8-burner range, convection and conventional ovens, charbroiler, 20-quart mixer, walk-in refrigerator, extra-large ice machine, dry storage, and pots, pans, and utensils.",
+      "Rates include utilities, linen service, trash service, and in-house equipment."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "$25/hr (20 hr / $500/mo min on 6-mo lease); $350/day drop-in",
+    "pricingNotes": [
+      "The official site lists a $75 application fee, credited toward rental fees.",
+      "Tenancy is $25/hour on a six-month lease with one additional six-month option, and a 20 hours / $500 per month minimum.",
+      "Overage hours are $30/hour. Cold or dry storage is $50 per shelf per month.",
+      "Drop-in tenants are out-of-town clients with registered businesses only, at $350 per day. Cold storage for drop-in tenants is $25 per shelf per day.",
+      "Rates include utilities, linen service, trash service, and use of in-house equipment."
+    ],
+    "pricingSourceUrl": "https://nolavore.net/commissary-kitchen/",
+    "availability": {
+      "status": "openings",
+      "note": "The commissary page says Nolavore is now accepting applications for kitchen tenants.",
+      "lastVerified": "2026-12-25"
+    },
+    "summary": "A licensed Central City commissary kitchen in New Orleans for caterers and food trucks, with hourly tenancy, monthly minimums, and a published drop-in day rate.",
+    "restrictions": [
+      "Drop-in rentals are limited to out-of-town clients with registered businesses.",
+      "Tenants need a completed application and rental agreement, business corporation documents, general liability insurance naming the landlord and property owner as additional insured, Department of Health and Hospitals approval, a food safety and sanitation certificate, and one month's security deposit."
+    ],
+    "sources": [
+      { "label": "Nolavore Commissary Kitchen", "url": "https://nolavore.net/commissary-kitchen/" },
+      { "label": "Nolavore contact", "url": "https://nolavore.net/contact/" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "salthouse-commissary-kitchen-charleston",
+    "name": "Salthouse Commissary Kitchen",
+    "city": "Charleston",
+    "state": "SC",
+    "stateName": "South Carolina",
+    "metro": "Charleston",
+    "address": "1740 Signal Point Road, Unit 250",
+    "postalCode": "29412",
+    "website": "https://www.salthousecatering.com/commissary",
+    "phone": "843-471-0491",
+    "email": "info@salthousecommissary.com",
+    "types": ["food-truck", "catering", "bakery"],
+    "pricingModels": [],
+    "amenities": ["food-truck-parking", "storage", "gray-water"],
+    "amenityNotes": [
+      "Newly renovated shared commissary of over 13,000 square feet on James Island.",
+      "Keyless entry and 24-hour security cameras.",
+      "Parking for 12 food trucks with power hookups.",
+      "Walk-in refrigeration and freezer, temperature-controlled dry storage, warehouse storage, and a loading dock.",
+      "On-site grease dumping and linen service.",
+      "Three double-stack convection ovens, a 10-burner range, fryer, 20-quart mixer, Robot Coupe, and a double rack dish machine."
+    ],
+    "pricingStatus": "contact",
+    "pricingSummary": "Contact for rates",
+    "pricingNotes": [
+      "The official page describes flexible long- and short-term rental options managed through The Food Corridor.",
+      "Specific dollar rates are not published on the commissary page."
+    ],
+    "availability": {
+      "status": "unknown",
+      "note": "The commissary page says the kitchen is filling up fast and asks businesses to apply. It does not publish a current openings count or a waitlist.",
+      "lastVerified": "2026-12-25"
+    },
+    "summary": "A James Island shared commissary in Charleston for food trucks, caterers, and bakers, with truck parking, walk-in storage, and intake through The Food Corridor.",
+    "sources": [
+      { "label": "Salthouse Commissary Kitchen", "url": "https://www.salthousecatering.com/commissary" }
+    ],
+    "ruleIds": []
+  },
+  {
+    "slug": "kitchen-hub-stl-high-ridge",
+    "name": "Kitchen Hub STL",
+    "city": "High Ridge",
+    "state": "MO",
+    "stateName": "Missouri",
+    "metro": "St. Louis",
+    "address": "4564 North Square Dr",
+    "postalCode": "63049",
+    "website": "https://twomenandagarden.com/kitchen-hub/",
+    "phone": "314-249-9517",
+    "types": ["food-truck", "ghost"],
+    "pricingModels": ["monthly"],
+    "amenities": ["food-truck-parking", "storage", "access-24-7"],
+    "amenityNotes": [
+      "Shared kitchen, commissary, ghost kitchen, and food business incubator operated by Two Men and a Garden in the St. Louis area.",
+      "Four separate shared kitchen spaces, plus private kitchens available.",
+      "24/7 access with security.",
+      "Food truck parking and electric hookups.",
+      "Large-capacity steam kettles, warehouse storage, shared office space, and a mailbox or business address."
+    ],
+    "pricingStatus": "verified",
+    "pricingSummary": "From $125/mo base membership + add-on fees",
+    "pricingNotes": [
+      "The official page lists plans starting at $125 per month base membership, plus add-on fees based on specific needs such as coolers, warehouse storage, freezers, and kitchen time.",
+      "The page does not publish the add-on dollar amounts."
+    ],
+    "pricingSourceUrl": "https://twomenandagarden.com/kitchen-hub/",
+    "availability": {
+      "status": "unknown",
+      "note": "The Kitchen Hub page does not publish current openings or a waitlist.",
+      "lastVerified": "2026-12-25"
+    },
+    "summary": "A High Ridge shared kitchen and commissary in the St. Louis metro with 24/7 access, food truck parking, warehouse storage, and a published base membership.",
+    "sources": [
+      { "label": "Kitchen Hub STL", "url": "https://twomenandagarden.com/kitchen-hub/" }
+    ],
+    "ruleIds": []
   }
 ]
